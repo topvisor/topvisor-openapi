@@ -39,6 +39,8 @@ export interface components {
             /** @constant */
             readonly Check_positions_with_filter_worsed_info: "Worsening positions for today`s check compared to {{ datePrev }}";
             /** @constant */
+            readonly Recheck_only_today_checks: "Only today's checks are allowed for recheck";
+            /** @constant */
             readonly domain_missed: "Domain not specified, check \"site\" parameter";
             /** @constant */
             readonly Incorrect_domain: "Invalid domain name";

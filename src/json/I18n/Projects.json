@@ -70,6 +70,10 @@
                         "const": "Worsening positions for today`s check compared to {{ datePrev }}",
                         "readOnly": true
                     },
+                    "Recheck_only_today_checks": {
+                        "const": "Only today's checks are allowed for recheck",
+                        "readOnly": true
+                    },
                     "domain_missed": {
                         "const": "Domain not specified, check \"site\" parameter",
                         "readOnly": true
@@ -1031,6 +1035,7 @@
                     "Check_positions_with_filter",
                     "Check_positions_with_filter_worsed",
                     "Check_positions_with_filter_worsed_info",
+                    "Recheck_only_today_checks",
                     "domain_missed",
                     "Incorrect_domain",
                     "owner_rights_error",
