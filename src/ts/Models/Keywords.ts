@@ -165,7 +165,7 @@ export interface components {
              *       ]
              *     }
              */
-            sf_ai_oveview_title?: string | null;
+            sf_ai_overview_title?: string | null;
             /**
              * @example {
              *       "need set qualifiers": [
@@ -175,7 +175,7 @@ export interface components {
              *       ]
              *     }
              */
-            sf_ai_oveview_body?: string | null;
+            sf_ai_overview_body?: string | null;
             /**
              * @example {
              *       "need set qualifiers": [
@@ -185,7 +185,7 @@ export interface components {
              *       ]
              *     }
              */
-            sf_ai_oveview_links?: unknown[] | null;
+            sf_ai_overview_links?: unknown[] | null;
             /**
              * @example {
              *       "need set qualifiers": [

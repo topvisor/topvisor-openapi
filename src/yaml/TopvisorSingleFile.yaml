@@ -9975,7 +9975,7 @@ components:
           example:
             need set qualifiers:
               - region_index
-        sf_ai_oveview_title:
+        sf_ai_overview_title:
           type: string
           nullable: true
           example:
@@ -9983,7 +9983,7 @@ components:
               - date
               - project_id
               - region_index
-        sf_ai_oveview_body:
+        sf_ai_overview_body:
           type: string
           nullable: true
           example:
@@ -9991,7 +9991,7 @@ components:
               - date
               - project_id
               - region_index
-        sf_ai_oveview_links:
+        sf_ai_overview_links:
           type: array
           nullable: true
           example:
