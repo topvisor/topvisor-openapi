@@ -61,6 +61,12 @@
                         "nullable": true,
                         "type": "string"
                     },
+                    "audit_headers": {
+                        "title": "Дополнительные HTTP-заголовки (аудит и радар).",
+                        "description": "Пары \"Имя=значение\" разделяются точкой с запятой или переводом строки.",
+                        "nullable": true,
+                        "type": "string"
+                    },
                     "audit_auto_collect_pages": {
                         "title": "Использовать ли при запуске аудита автоматический сбор URL (аудит).",
                         "nullable": true,

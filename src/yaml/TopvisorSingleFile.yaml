@@ -7881,6 +7881,11 @@ components:
           title: Дополнитлеьные Cookies (аудит).
           nullable: true
           type: string
+        audit_headers:
+          title: Дополнительные HTTP-заголовки (аудит и радар).
+          description: Пары "Имя=значение" разделяются точкой с запятой или переводом строки.
+          nullable: true
+          type: string
         audit_auto_collect_pages:
           title: Использовать ли при запуске аудита автоматический сбор URL (аудит).
           nullable: true
@@ -7958,6 +7963,7 @@ components:
         - audit_user_agent
         - audit_use_cookie
         - audit_cookies
+        - audit_headers
         - audit_scan_links
         - audit_scan_images
         - audit_scan_js
@@ -7982,6 +7988,7 @@ components:
         - AuditUserAgent
         - AuditUseCookie
         - AuditCookies
+        - AuditHeaders
         - AuditScanLinks
         - AuditScanImages
         - AuditScanJs
@@ -8003,6 +8010,7 @@ components:
         - WatcherStripTagsFromResult
         - ServerLocation
       x-enum-descriptions:
+        - null
         - null
         - null
         - null

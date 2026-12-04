@@ -32,6 +32,11 @@ export interface components {
             audit_resource_delay?: number | null;
             /** Дополнитлеьные Cookies (аудит). */
             audit_cookies?: string | null;
+            /**
+             * Дополнительные HTTP-заголовки (аудит и радар).
+             * @description Пары "Имя=значение" разделяются точкой с запятой или переводом строки.
+             */
+            audit_headers?: string | null;
             /** Использовать ли при запуске аудита автоматический сбор URL (аудит). */
             audit_auto_collect_pages?: boolean | null;
             /** Лимит страниц при автоматическом проходе по сайту (аудит). */

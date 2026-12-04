@@ -313,6 +313,8 @@ export interface components {
             /** @constant */
             readonly Use_cookie: "Use cookie";
             /** @constant */
+            readonly Headers: "Additional headers";
+            /** @constant */
             readonly Scan_images: "Scan images";
             /** @constant */
             readonly Scan_js: "Scan JS";
@@ -330,6 +332,7 @@ export interface components {
                 audit_page_delay: "How often crawler can open site URLs. If the delay is small, audit will end faster, but the site can go down due to high load. The bigger is the delay, the longer the check will go.<br><br>The delay can increase, if you check Core Web Vitals. For CWV JS is executed, and you need wait for the full rendering of every URL, that takes at least 20 s.";
                 audit_resource_delay: "How often crawler can open site resources (images, JS, CSS). If the delay is small, audit will end faster, but the site can go down due to high load. The bigger is the delay, the longer the check will go.";
                 audit_use_cookie: "Turn this feature on, if your DDoS protection uses cookies.<br><br>But it may cause more personalized information in checks and they could be distorted.";
+                audit_headers: "Headers the crawler will send in requests to the site. Specify one header per line in the \"Name=value\" format. Only Authorization and X-* headers are allowed.";
                 audit_scan_images: "";
                 audit_scan_js: "";
                 audit_scan_css: "";

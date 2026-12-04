@@ -13,6 +13,7 @@
                     "audit_user_agent",
                     "audit_use_cookie",
                     "audit_cookies",
+                    "audit_headers",
                     "audit_scan_links",
                     "audit_scan_images",
                     "audit_scan_js",
@@ -38,6 +39,7 @@
                     "AuditUserAgent",
                     "AuditUseCookie",
                     "AuditCookies",
+                    "AuditHeaders",
                     "AuditScanLinks",
                     "AuditScanImages",
                     "AuditScanJs",
@@ -60,6 +62,7 @@
                     "ServerLocation"
                 ],
                 "x-enum-descriptions": [
+                    null,
                     null,
                     null,
                     null,
