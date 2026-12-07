@@ -21,6 +21,7 @@ export interface components {
             context_lang: string;
             context_location: string;
             context_custom: string;
+            strict: number;
             models_available?: {
                 name: string;
                 key: unknown;

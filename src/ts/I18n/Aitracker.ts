@@ -31,6 +31,10 @@ export interface components {
             /** @constant */
             readonly Brand_aliases_for_competitors_placeholder: "Aliases, separated by commas";
             /** @constant */
+            readonly Strict_brand_matching: "Exact match";
+            /** @constant */
+            readonly Strict_brand_matching_hint: "Looks for an exact match to the brand website, name, or one of its listed aliases in the AI response.";
+            /** @constant */
             readonly Brand_description: "Description";
             /** @constant */
             readonly Brand_description_placeholder: "SEO analytics platform";

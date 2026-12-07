@@ -7363,6 +7363,8 @@ components:
           type: string
         context_custom:
           type: string
+        strict:
+          type: integer
         models_available:
           type: array
           items:
@@ -7383,6 +7385,7 @@ components:
         - context_lang
         - context_location
         - context_custom
+        - strict
     AiTracker_2.Methods.Summary.Get:
       type: object
       properties:

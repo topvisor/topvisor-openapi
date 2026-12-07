@@ -54,6 +54,14 @@
                         "const": "Aliases, separated by commas",
                         "readOnly": true
                     },
+                    "Strict_brand_matching": {
+                        "const": "Exact match",
+                        "readOnly": true
+                    },
+                    "Strict_brand_matching_hint": {
+                        "const": "Looks for an exact match to the brand website, name, or one of its listed aliases in the AI response.",
+                        "readOnly": true
+                    },
                     "Brand_description": {
                         "const": "Description",
                         "readOnly": true
@@ -294,6 +302,8 @@
                     "Brand_aliases",
                     "Brand_aliases_hint",
                     "Brand_aliases_for_competitors_placeholder",
+                    "Strict_brand_matching",
+                    "Strict_brand_matching_hint",
                     "Brand_description",
                     "Brand_description_placeholder",
                     "Brand_description_hint",

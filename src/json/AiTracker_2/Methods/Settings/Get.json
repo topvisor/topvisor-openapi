@@ -45,6 +45,9 @@
                     "context_custom": {
                         "type": "string"
                     },
+                    "strict": {
+                        "type": "integer"
+                    },
                     "models_available": {
                         "type": "array",
                         "items": {
@@ -71,7 +74,8 @@
                     "models_keys",
                     "context_lang",
                     "context_location",
-                    "context_custom"
+                    "context_custom",
+                    "strict"
                 ]
             }
         }
