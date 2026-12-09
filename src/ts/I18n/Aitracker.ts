@@ -33,7 +33,7 @@ export interface components {
             /** @constant */
             readonly Strict_brand_matching: "Exact match";
             /** @constant */
-            readonly Strict_brand_matching_hint: "Switch on this option so that brand mentions can be identified solely based on the presence of the specified site, names or aliases within the response text. If this option is disabled, brand detection will rely on \"smart search\" that automatically accounts for aliases and various spellings; however, this may lead to confusion between similar brands if there is little information about them in AI database.<br><br>\n\tIf the option is enabled, ensure that you have included all possible variations of the brand name—such as different keyboard layouts, grammatical forms, and common colloquial names—in the list of aliases.";
+            readonly Strict_brand_matching_hint: "Switch on this option so that brand mentions can be identified solely based on the presence of the specified site, names or aliases within AI response. If this option is disabled, brand detection will rely on \"smart search\" that automatically accounts for aliases and various spellings; however, this may lead to confusion between similar brands if there is little information about them in AI database.<br><br>\n\tIf the option is enabled, ensure that you have included all possible variations of the brand name—such as different keyboard layouts, grammatical forms, and common colloquial names—in the list of aliases.";
             /** @constant */
             readonly Brand_description: "Description";
             /** @constant */
