@@ -12,6 +12,8 @@ export interface components {
          * @description Для получения текущих настроек используйте: /get/projects_2/projects/.
          */
         "AiTracker_2.Methods.Settings.Edit": {
+            /** Поиск упоминаний по точному совпадению с именем бренда или его алиасом. */
+            strict?: boolean | null;
             /** Список моделей ИИ. */
             models_keys?: unknown;
             /** Настройки контекста: Язык. */

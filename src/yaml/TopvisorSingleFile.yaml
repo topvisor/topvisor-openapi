@@ -7311,6 +7311,10 @@ components:
     AiTracker_2.Methods.Settings.Edit:
       type: object
       properties:
+        strict:
+          title: Поиск упоминаний по точному совпадению с именем бренда или его алиасом.
+          nullable: true
+          type: boolean
         models_keys:
           title: Список моделей ИИ.
           nullable: true
