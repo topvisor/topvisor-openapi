@@ -78,6 +78,16 @@ export interface components {
              * @example {
              *       "need set qualifiers": [
              *         "date",
+             *         "model_key",
+             *         "project_id"
+             *       ]
+             *     }
+             */
+            web_search?: any;
+            /**
+             * @example {
+             *       "need set qualifiers": [
+             *         "date",
              *         "model_key"
              *       ]
              *     }

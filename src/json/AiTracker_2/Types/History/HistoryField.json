@@ -17,7 +17,8 @@
                     "mentioned",
                     "position",
                     "position_max",
-                    "sentiment"
+                    "sentiment",
+                    "web_search"
                 ],
                 "x-enum-varnames": [
                     "Response",
@@ -27,9 +28,11 @@
                     "Mentioned",
                     "Position",
                     "PositionMax",
-                    "Sentiment"
+                    "Sentiment",
+                    "WebSearch"
                 ],
                 "x-enum-descriptions": [
+                    null,
                     null,
                     null,
                     null,
