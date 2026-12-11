@@ -57,6 +57,14 @@ export interface components {
             /** @constant */
             readonly Prompts_placeholder: "Add prompts, each on a new line";
             /** @constant */
+            readonly Prompt_research: "Prompt Research";
+            /** @constant */
+            readonly Prompt_research_topics: "Topics for prompt research";
+            /** @constant */
+            readonly Prompt_research_topics_hint: "Enter the topics you want to find prompts for (one topic per line)";
+            /** @constant */
+            readonly Prompt_research_topics_placeholder: "Tracking search engine rankings\nBrand visibility in AI\nBuilding a keyword list";
+            /** @constant */
             readonly Settings_models: "Select AIs";
             /** @constant */
             readonly No_data_in_day: "There are no checks in the picked period.<br>🛠️ <a href=\"/support/ai-tracker/\" target=\"_blank\">How AI Tracker works →</a> and 🎯 <a href=\"/ai-tracker/\" target=\"_blank\">Why you need to check mentions in AI</a>";

@@ -106,6 +106,22 @@
                         "const": "Add prompts, each on a new line",
                         "readOnly": true
                     },
+                    "Prompt_research": {
+                        "const": "Prompt Research",
+                        "readOnly": true
+                    },
+                    "Prompt_research_topics": {
+                        "const": "Topics for prompt research",
+                        "readOnly": true
+                    },
+                    "Prompt_research_topics_hint": {
+                        "const": "Enter the topics you want to find prompts for (one topic per line)",
+                        "readOnly": true
+                    },
+                    "Prompt_research_topics_placeholder": {
+                        "const": "Tracking search engine rankings\nBrand visibility in AI\nBuilding a keyword list",
+                        "readOnly": true
+                    },
                     "Settings_models": {
                         "const": "Select AIs",
                         "readOnly": true
@@ -315,6 +331,10 @@
                     "Cost_of_analysis",
                     "Settings_prompts",
                     "Prompts_placeholder",
+                    "Prompt_research",
+                    "Prompt_research_topics",
+                    "Prompt_research_topics_hint",
+                    "Prompt_research_topics_placeholder",
                     "Settings_models",
                     "No_data_in_day",
                     "No_data_by_filter",
