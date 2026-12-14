@@ -99,7 +99,7 @@
                         "readOnly": true
                     },
                     "Settings_prompts": {
-                        "const": "Settings prompts",
+                        "const": "Setting prompts",
                         "readOnly": true
                     },
                     "Prompts_placeholder": {
