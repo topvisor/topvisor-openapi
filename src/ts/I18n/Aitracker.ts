@@ -53,7 +53,7 @@ export interface components {
             /** @constant */
             readonly Cost_of_analysis: "Cost of analysis";
             /** @constant */
-            readonly Settings_prompts: "Setting prompts";
+            readonly Settings_prompts: "Prompts settings";
             /** @constant */
             readonly Prompts_placeholder: "Add prompts, each on a new line";
             /** @constant */
