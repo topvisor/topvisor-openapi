@@ -1,0 +1,34 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/I18n.Forms",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "I18n.Forms": {
+                "type": "object",
+                "properties": {
+                    "Choose_file": {
+                        "const": "Choose file",
+                        "readOnly": true
+                    },
+                    "Editing_not_supported": {
+                        "const": "Editing is not supported",
+                        "readOnly": true
+                    },
+                    "Close_without_saving_question": {
+                        "const": "Close the window? Unsaved changes will be lost.",
+                        "readOnly": true
+                    }
+                },
+                "required": [
+                    "Choose_file",
+                    "Editing_not_supported",
+                    "Close_without_saving_question"
+                ]
+            }
+        }
+    }
+}

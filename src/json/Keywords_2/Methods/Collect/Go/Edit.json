@@ -10,9 +10,8 @@
             "Keywords_2.Methods.Collect.Go.Edit": {
                 "type": "object",
                 "properties": {
-                    "keywords": {
-                        "title": "Список исходных запросов.",
-                        "type": "array"
+                    "target_service": {
+                        "default": "keywords"
                     },
                     "qualifiers": {
                         "title": "Объекты определителей настроек ПС и регионов.",
@@ -22,18 +21,36 @@
                             }
                         ]
                     },
+                    "currency": {
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../../TV/API/Types/Currency.json#/components/schemas/TV.API.Types.Currency"
+                            }
+                        ]
+                    },
+                    "keywords": {
+                        "title": "Список исходных запросов.",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
                     "keywords_minus": {
                         "title": "Минус фразы (только для searcher_key = 0 и searcher_key = 1).",
-                        "type": "array"
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
                     },
                     "to_group_id": {
-                        "title": "Id группы для размещения подобранных запросов.",
+                        "title": "Id группы для размещения подобранных запросов или промптов.",
                         "description": "Можно указывать только при `in_one_group` = `true`.",
                         "nullable": true,
                         "type": "integer"
                     },
                     "in_one_group": {
-                        "title": "Собирать все запросы в одну группу.",
+                        "title": "Собирать все результаты в одну группу.",
                         "type": "boolean"
                     },
                     "to_id": {
@@ -49,26 +66,14 @@
                             }
                         ]
                     },
-                    "currency": {
-                        "nullable": true,
-                        "allOf": [
-                            {
-                                "$ref": "../../../../TV/API/Types/Currency.json#/components/schemas/TV.API.Types.Currency"
-                            }
-                        ]
-                    },
-                    "debug": {
-                        "nullable": true,
-                        "type": "boolean"
-                    },
                     "project_id": {
                         "title": "ID проекта.",
                         "type": "integer"
                     }
                 },
                 "required": [
-                    "keywords",
                     "qualifiers",
+                    "keywords",
                     "project_id"
                 ],
                 "title": "Постановка задачи на подбор запросов."
@@ -76,7 +81,18 @@
             "Keywords_2.Methods.Collect.Go.Edit.Exec": {
                 "title": "Массив созданных групп.",
                 "nullable": true,
-                "type": "array"
+                "anyOf": [
+                    {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "object",
+                            "additionalProperties": {}
+                        }
+                    },
+                    {
+                        "type": "null"
+                    }
+                ]
             }
         }
     }

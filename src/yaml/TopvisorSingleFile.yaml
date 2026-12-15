@@ -4014,6 +4014,34 @@ paths:
                           - result
                       - $ref: '#/components/schemas/ResponseSuccess'
                   - $ref: '#/components/schemas/ResponseError'
+  /add/projects_2/tasks/geoDependence/:
+    post:
+      operationId: AddProjects2TasksGeoDependence
+      tags:
+        - Projects_2
+      summary: Создание задачи на проверку геозависимости.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add'
+        required: true
+      responses:
+        '200':
+          description: ''
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - allOf:
+                      - type: object
+                        properties:
+                          result:
+                            $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add.Exec'
+                        required:
+                          - result
+                      - $ref: '#/components/schemas/ResponseSuccess'
+                  - $ref: '#/components/schemas/ResponseError'
   /add/projects_2/tasks/indexing/:
     post:
       operationId: AddProjects2TasksIndexing
@@ -4627,6 +4655,62 @@ paths:
                           - result
                       - $ref: '#/components/schemas/ResponseSuccess'
                   - $ref: '#/components/schemas/ResponseError'
+  /edit/keywords_2/collectAi/brand/go/:
+    post:
+      operationId: EditKeywords2CollectAiBrandGo
+      tags:
+        - Keywords_2
+      summary: Постановка задачи на подбор по бренду с помощью AI.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Go.Edit'
+        required: true
+      responses:
+        '200':
+          description: ''
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - allOf:
+                      - type: object
+                        properties:
+                          result:
+                            $ref: '#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Go.Edit.Exec'
+                        required:
+                          - result
+                      - $ref: '#/components/schemas/ResponseSuccess'
+                  - $ref: '#/components/schemas/ResponseError'
+  /get/keywords_2/collectAi/brand/price/:
+    post:
+      operationId: GetKeywords2CollectAiBrandPrice
+      tags:
+        - Keywords_2
+      summary: Получение стоимости подбора по бренду с помощью AI.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Price.Get'
+        required: true
+      responses:
+        '200':
+          description: ''
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - allOf:
+                      - type: object
+                        properties:
+                          result:
+                            $ref: '#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Price.Get.Exec'
+                        required:
+                          - result
+                      - $ref: '#/components/schemas/ResponseSuccess'
+                  - $ref: '#/components/schemas/ResponseError'
   /edit/keywords_2/keywords/export/toProject/:
     post:
       operationId: EditKeywords2KeywordsExportToProject
@@ -4856,6 +4940,34 @@ paths:
                           - result
                       - $ref: '#/components/schemas/ResponseSuccess'
                   - $ref: '#/components/schemas/ResponseError'
+  /get/projects_2/tasks/geoDependence/price/:
+    post:
+      operationId: GetProjects2TasksGeoDependencePrice
+      tags:
+        - Projects_2
+      summary: Получение цены проверки геозависимости задачи без создания проекта.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get'
+        required: true
+      responses:
+        '200':
+          description: ''
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - allOf:
+                      - type: object
+                        properties:
+                          result:
+                            $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec'
+                        required:
+                          - result
+                      - $ref: '#/components/schemas/ResponseSuccess'
+                  - $ref: '#/components/schemas/ResponseError'
   /get/projects_2/tasks/indexing/price/:
     post:
       operationId: GetProjects2TasksIndexingPrice
@@ -5048,62 +5160,6 @@ paths:
                         properties:
                           result:
                             $ref: '#/components/schemas/Projects_2.Methods.Tasks.Keywords.Collect.Price.Get.Exec'
-                        required:
-                          - result
-                      - $ref: '#/components/schemas/ResponseSuccess'
-                  - $ref: '#/components/schemas/ResponseError'
-  /add/projects_2/tasks/geoDependence/:
-    post:
-      operationId: AddProjects2TasksGeoDependence
-      tags:
-        - Projects_2
-      summary: Создание задачи на проверку геозависимости.
-      requestBody:
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add'
-        required: true
-      responses:
-        '200':
-          description: ''
-          content:
-            application/json:
-              schema:
-                oneOf:
-                  - allOf:
-                      - type: object
-                        properties:
-                          result:
-                            $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add.Exec'
-                        required:
-                          - result
-                      - $ref: '#/components/schemas/ResponseSuccess'
-                  - $ref: '#/components/schemas/ResponseError'
-  /get/projects_2/tasks/geoDependence/price/:
-    post:
-      operationId: GetProjects2TasksGeoDependencePrice
-      tags:
-        - Projects_2
-      summary: Получение цены проверки геозависимости задачи без создания проекта.
-      requestBody:
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get'
-        required: true
-      responses:
-        '200':
-          description: ''
-          content:
-            application/json:
-              schema:
-                oneOf:
-                  - allOf:
-                      - type: object
-                        properties:
-                          result:
-                            $ref: '#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec'
                         required:
                           - result
                       - $ref: '#/components/schemas/ResponseSuccess'
@@ -14280,19 +14336,6 @@ components:
       items:
         $ref: '#/components/schemas/Keywords_2.Types.Collect.Qualifier'
       title: Определители с настройками для подбора.
-    Keywords_2.Types.Collect.ToType:
-      type: string
-      enum:
-        - in_folder
-        - in_folder_last
-      x-enum-varnames:
-        - Folder
-        - FolderLast
-      x-enum-descriptions:
-        - В папку, перед существующими группами.
-        - В папку, после существующих групп.
-      title: Куда добавлять добавляемые группы.
-      description: Всегда должен содержать значения из Keywords_2\Types\Groups\ToType.
     TV.API.Types.Currency:
       type: string
       enum:
@@ -14309,26 +14352,49 @@ components:
         Этот общий тип, не зависящий от контекста
 
         Дополниетольно нужно проверять в API методах через site()->checkAllowCurrency() в функции check()
+    Keywords_2.Types.Collect.ToType:
+      type: string
+      enum:
+        - in_folder
+        - in_folder_last
+      x-enum-varnames:
+        - Folder
+        - FolderLast
+      x-enum-descriptions:
+        - В папку, перед существующими группами.
+        - В папку, после существующих групп.
+      title: Куда добавлять добавляемые группы.
+      description: Всегда должен содержать значения из Keywords_2\Types\Groups\ToType.
     Keywords_2.Methods.Collect.Go.Edit:
       type: object
       properties:
-        keywords:
-          title: Список исходных запросов.
-          type: array
+        target_service:
+          default: keywords
         qualifiers:
           title: Объекты определителей настроек ПС и регионов.
           allOf:
             - $ref: '#/components/schemas/Keywords_2.Types.Collect.Qualifiers'
+        currency:
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.Currency'
+        keywords:
+          title: Список исходных запросов.
+          type: array
+          items:
+            type: string
         keywords_minus:
           title: Минус фразы (только для searcher_key = 0 и searcher_key = 1).
           type: array
+          items:
+            type: string
         to_group_id:
-          title: Id группы для размещения подобранных запросов.
+          title: Id группы для размещения подобранных запросов или промптов.
           description: Можно указывать только при `in_one_group` = `true`.
           nullable: true
           type: integer
         in_one_group:
-          title: Собирать все запросы в одну группу.
+          title: Собирать все результаты в одну группу.
           type: boolean
         to_id:
           title: Id папки для новых групп.
@@ -14338,25 +14404,23 @@ components:
           default: in_folder_last
           allOf:
             - $ref: '#/components/schemas/Keywords_2.Types.Collect.ToType'
-        currency:
-          nullable: true
-          allOf:
-            - $ref: '#/components/schemas/TV.API.Types.Currency'
-        debug:
-          nullable: true
-          type: boolean
         project_id:
           title: ID проекта.
           type: integer
       required:
-        - keywords
         - qualifiers
+        - keywords
         - project_id
       title: Постановка задачи на подбор запросов.
     Keywords_2.Methods.Collect.Go.Edit.Exec:
       title: Массив созданных групп.
       nullable: true
-      type: array
+      anyOf:
+        - type: object
+          additionalProperties:
+            type: object
+            additionalProperties: {}
+        - type: 'null'
     Keywords_2.Methods.Collect.Price.Get:
       type: object
       properties:
@@ -14364,23 +14428,33 @@ components:
           title: 'Отображать сумму с учетом скидки (по умолчанию: 1).'
           default: true
           type: boolean
-        keywords:
-          title: Список исходных запросов.
-          type: array
+        target_service:
+          default: keywords
         qualifiers:
           title: Объекты определителей настроек ПС и регионов.
           allOf:
             - $ref: '#/components/schemas/Keywords_2.Types.Collect.Qualifiers'
+        currency:
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.Currency'
+        keywords:
+          title: Список исходных запросов.
+          type: array
+          items:
+            type: string
         keywords_minus:
           title: Минус фразы (только для searcher_key = 0 и searcher_key = 1).
           type: array
+          items:
+            type: string
         to_group_id:
-          title: Id группы для размещения подобранных запросов.
+          title: Id группы для размещения подобранных запросов или промптов.
           description: Можно указывать только при `in_one_group` = `true`.
           nullable: true
           type: integer
         in_one_group:
-          title: Собирать все запросы в одну группу.
+          title: Собирать все результаты в одну группу.
           type: boolean
         to_id:
           title: Id папки для новых групп.
@@ -14390,19 +14464,12 @@ components:
           default: in_folder_last
           allOf:
             - $ref: '#/components/schemas/Keywords_2.Types.Collect.ToType'
-        currency:
-          nullable: true
-          allOf:
-            - $ref: '#/components/schemas/TV.API.Types.Currency'
-        debug:
-          nullable: true
-          type: boolean
         project_id:
           title: ID проекта.
           type: integer
       required:
-        - keywords
         - qualifiers
+        - keywords
         - project_id
       title: Получение стоимости подбора запросов.
     Keywords_2.Methods.Collect.Price.Get.Exec:
@@ -16321,6 +16388,44 @@ components:
     Projects_2.Methods.Projects.Tags.Edit.Exec:
       nullable: true
       type: integer
+    Projects_2.Objects.Task.Relevant.Qualifier:
+      type: object
+      properties:
+        region_lang:
+          nullable: true
+          type: string
+        searcher_key: {}
+        region_key:
+          type: integer
+        region_device: {}
+        region_alt: {}
+      required:
+        - searcher_key
+        - region_key
+        - region_device
+        - region_alt
+      title: Объект определитель для проверки релевантности.
+    Projects_2.Objects.Task.Relevant.Qualifiers:
+      type: array
+      items:
+        $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifier'
+      title: Определители для проверки релевантности.
+    Projects_2.Methods.Tasks.GeoDependence.Add:
+      type: object
+      properties:
+        keywords:
+          title: Запросы.
+          type: array
+        qualifiers:
+          title: Поисковые системы, регионы и устройства для проверки.
+          allOf:
+            - $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifiers'
+      required:
+        - keywords
+        - qualifiers
+      title: Создание задачи на проверку геозависимости.
+    Projects_2.Methods.Tasks.GeoDependence.Add.Exec:
+      type: integer
     Urls_2.Types.Import.File:
       anyOf:
         - type: string
@@ -16357,28 +16462,6 @@ components:
       title: Создание задачи на индексацию.
     Projects_2.Methods.Tasks.Indexing.Add.Exec:
       type: integer
-    Projects_2.Objects.Task.Relevant.Qualifier:
-      type: object
-      properties:
-        region_lang:
-          nullable: true
-          type: string
-        searcher_key: {}
-        region_key:
-          type: integer
-        region_device: {}
-        region_alt: {}
-      required:
-        - searcher_key
-        - region_key
-        - region_device
-        - region_alt
-      title: Объект определитель для проверки релевантности.
-    Projects_2.Objects.Task.Relevant.Qualifiers:
-      type: array
-      items:
-        $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifier'
-      title: Определители для проверки релевантности.
     Projects_2.Methods.Tasks.Relevants.Add:
       type: object
       properties:
@@ -16987,6 +17070,169 @@ components:
               - limits
       required:
         - pricesByUsers
+    Keywords_2.Types.CollectAi.Context.Brand:
+      type: object
+      properties:
+        name:
+          type: string
+        url:
+          type: string
+        description:
+          type: string
+      required:
+        - name
+        - url
+        - description
+      title: Данные бренда для API подбора запросов или промптов.
+    Keywords_2.Types.CollectAi.Qualifier:
+      type: object
+      properties:
+        model_key: {}
+        region_key:
+          type: integer
+        region_lang:
+          nullable: true
+          type: string
+      required:
+        - model_key
+        - region_key
+      title: Определитель с настройками для AI-подбора.
+    Keywords_2.Types.CollectAi.Qualifiers:
+      type: array
+      items:
+        $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Qualifier'
+      title: Определители моделей и регионов для AI-подбора.
+    Keywords_2.Methods.CollectAi.Brand.Go.Edit:
+      type: object
+      properties:
+        context:
+          title: Данные бренда для подбора запросов или промптов.
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Context.Brand'
+        target_service:
+          default: keywords_ai
+        qualifiers:
+          title: Определители моделей и регионов для запуска задач.
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Qualifiers'
+        keywords:
+          title: Список исходных запросов.
+          type: array
+          items:
+            type: string
+        keywords_minus:
+          title: Минус фразы (только для searcher_key = 0 и searcher_key = 1).
+          type: array
+          items:
+            type: string
+        to_group_id:
+          title: Id группы для размещения подобранных запросов или промптов.
+          description: Можно указывать только при `in_one_group` = `true`.
+          nullable: true
+          type: integer
+        in_one_group:
+          title: Собирать все результаты в одну группу.
+          type: boolean
+        to_id:
+          title: Id папки для новых групп.
+          type: integer
+        to_type:
+          nullable: true
+          default: in_folder_last
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.Collect.ToType'
+        project_id:
+          title: ID проекта.
+          type: integer
+      required:
+        - context
+        - qualifiers
+        - keywords
+        - project_id
+      title: Постановка задачи на подбор по бренду с помощью AI.
+    Keywords_2.Methods.CollectAi.Brand.Go.Edit.Exec:
+      title: Массив созданных групп.
+      nullable: true
+      anyOf:
+        - type: object
+          additionalProperties:
+            type: object
+            additionalProperties: {}
+        - type: 'null'
+    Keywords_2.Methods.CollectAi.Brand.Price.Get:
+      type: object
+      properties:
+        context:
+          title: Данные бренда для подбора запросов или промптов.
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Context.Brand'
+        target_service:
+          default: keywords_ai
+        qualifiers:
+          title: Определители моделей и регионов для запуска задач.
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Qualifiers'
+        keywords:
+          title: Список исходных запросов.
+          type: array
+          items:
+            type: string
+        keywords_minus:
+          title: Минус фразы (только для searcher_key = 0 и searcher_key = 1).
+          type: array
+          items:
+            type: string
+        to_group_id:
+          title: Id группы для размещения подобранных запросов или промптов.
+          description: Можно указывать только при `in_one_group` = `true`.
+          nullable: true
+          type: integer
+        in_one_group:
+          title: Собирать все результаты в одну группу.
+          type: boolean
+        to_id:
+          title: Id папки для новых групп.
+          type: integer
+        to_type:
+          nullable: true
+          default: in_folder_last
+          allOf:
+            - $ref: '#/components/schemas/Keywords_2.Types.Collect.ToType'
+        project_id:
+          title: ID проекта.
+          type: integer
+      required:
+        - context
+        - qualifiers
+        - keywords
+        - project_id
+      title: Получение стоимости подбора по бренду с помощью AI.
+    Keywords_2.Methods.CollectAi.Brand.Price.Get.Exec:
+      title: Информация о стоимости запуска подбора с помощью AI.
+      type: object
+      properties:
+        pricesByUsers:
+          type: object
+          additionalProperties:
+            type: object
+            properties:
+              price:
+                type: number
+              priceOriginal:
+                type: number
+              qualifiers:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Keywords_2.Types.CollectAi.Qualifier'
+              comment:
+                type: string
+            required:
+              - price
+              - priceOriginal
+              - qualifiers
+              - comment
+      required:
+        - pricesByUsers
     Keywords_2.Methods.Keywords.Export.ToProject.Edit:
       type: object
       properties:
@@ -17363,6 +17609,24 @@ components:
       title: Настройка сортировки регионов.
     Positions_2.Methods.Searchers.Regions.Sort.Edit.Exec:
       nullable: true
+    Projects_2.Methods.Tasks.GeoDependence.Price.Get:
+      type: object
+      properties:
+        keywords:
+          type: array
+          items:
+            type: string
+        qualifiers:
+          title: Поисковые системы, регионы и устройства для проверки.
+          allOf:
+            - $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifiers'
+      required:
+        - keywords
+        - qualifiers
+      title: Получение цены проверки геозависимости задачи без создания проекта.
+    Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec:
+      title: Рассчитать цену и подготовить транзакцию для проверки баланса.
+      type: number
     Projects_2.Methods.Tasks.Indexing.Price.Get:
       type: object
       properties:
@@ -17515,38 +17779,4 @@ components:
         - qualifiers
       title: Получение цены сбора запросов без создания проекта.
     Projects_2.Methods.Tasks.Keywords.Collect.Price.Get.Exec:
-      type: number
-    Projects_2.Methods.Tasks.GeoDependence.Add:
-      type: object
-      properties:
-        keywords:
-          title: Запросы.
-          type: array
-        qualifiers:
-          title: Поисковые системы, регионы и устройства для проверки.
-          allOf:
-            - $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifiers'
-      required:
-        - keywords
-        - qualifiers
-      title: Создание задачи на проверку геозависимости.
-    Projects_2.Methods.Tasks.GeoDependence.Add.Exec:
-      type: integer
-    Projects_2.Methods.Tasks.GeoDependence.Price.Get:
-      type: object
-      properties:
-        keywords:
-          type: array
-          items:
-            type: string
-        qualifiers:
-          title: Поисковые системы, регионы и устройства для проверки.
-          allOf:
-            - $ref: '#/components/schemas/Projects_2.Objects.Task.Relevant.Qualifiers'
-      required:
-        - keywords
-        - qualifiers
-      title: Получение цены проверки геозависимости задачи без создания проекта.
-    Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec:
-      title: Рассчитать цену и подготовить транзакцию для проверки баланса.
       type: number

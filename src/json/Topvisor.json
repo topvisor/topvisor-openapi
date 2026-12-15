@@ -7309,6 +7309,59 @@
                 }
             }
         },
+        "/add/projects_2/tasks/geoDependence/": {
+            "post": {
+                "operationId": "AddProjects2TasksGeoDependence",
+                "tags": [
+                    "Projects_2"
+                ],
+                "summary": "Создание задачи на проверку геозависимости.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Projects_2/Methods/Tasks/GeoDependence/Add.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Projects_2/Methods/Tasks/GeoDependence/Add.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/add/projects_2/tasks/indexing/": {
             "post": {
                 "operationId": "AddProjects2TasksIndexing",
@@ -8465,6 +8518,112 @@
                 }
             }
         },
+        "/edit/keywords_2/collectAi/brand/go/": {
+            "post": {
+                "operationId": "EditKeywords2CollectAiBrandGo",
+                "tags": [
+                    "Keywords_2"
+                ],
+                "summary": "Постановка задачи на подбор по бренду с помощью AI.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Keywords_2/Methods/CollectAi/Brand/Go/Edit.json#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Go.Edit"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Keywords_2/Methods/CollectAi/Brand/Go/Edit.json#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Go.Edit.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/get/keywords_2/collectAi/brand/price/": {
+            "post": {
+                "operationId": "GetKeywords2CollectAiBrandPrice",
+                "tags": [
+                    "Keywords_2"
+                ],
+                "summary": "Получение стоимости подбора по бренду с помощью AI.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Keywords_2/Methods/CollectAi/Brand/Price/Get.json#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Price.Get"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Keywords_2/Methods/CollectAi/Brand/Price/Get.json#/components/schemas/Keywords_2.Methods.CollectAi.Brand.Price.Get.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/edit/keywords_2/keywords/export/toProject/": {
             "post": {
                 "operationId": "EditKeywords2KeywordsExportToProject",
@@ -8889,6 +9048,59 @@
                 }
             }
         },
+        "/get/projects_2/tasks/geoDependence/price/": {
+            "post": {
+                "operationId": "GetProjects2TasksGeoDependencePrice",
+                "tags": [
+                    "Projects_2"
+                ],
+                "summary": "Получение цены проверки геозависимости задачи без создания проекта.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Projects_2/Methods/Tasks/GeoDependence/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Projects_2/Methods/Tasks/GeoDependence/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/get/projects_2/tasks/indexing/price/": {
             "post": {
                 "operationId": "GetProjects2TasksIndexingPrice",
@@ -9238,112 +9450,6 @@
                                                     "properties": {
                                                         "result": {
                                                             "$ref": "Projects_2/Methods/Tasks/Keywords/Collect/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.Collect.Price.Get.Exec"
-                                                        }
-                                                    },
-                                                    "required": [
-                                                        "result"
-                                                    ]
-                                                },
-                                                {
-                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
-                                                }
-                                            ]
-                                        },
-                                        {
-                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
-                                        }
-                                    ]
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "/add/projects_2/tasks/geoDependence/": {
-            "post": {
-                "operationId": "AddProjects2TasksGeoDependence",
-                "tags": [
-                    "Projects_2"
-                ],
-                "summary": "Создание задачи на проверку геозависимости.",
-                "requestBody": {
-                    "content": {
-                        "application/json": {
-                            "schema": {
-                                "$ref": "Projects_2/Methods/Tasks/GeoDependence/Add.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add"
-                            }
-                        }
-                    },
-                    "required": true
-                },
-                "responses": {
-                    "200": {
-                        "description": "",
-                        "content": {
-                            "application/json": {
-                                "schema": {
-                                    "oneOf": [
-                                        {
-                                            "allOf": [
-                                                {
-                                                    "type": "object",
-                                                    "properties": {
-                                                        "result": {
-                                                            "$ref": "Projects_2/Methods/Tasks/GeoDependence/Add.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Add.Exec"
-                                                        }
-                                                    },
-                                                    "required": [
-                                                        "result"
-                                                    ]
-                                                },
-                                                {
-                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
-                                                }
-                                            ]
-                                        },
-                                        {
-                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
-                                        }
-                                    ]
-                                }
-                            }
-                        }
-                    }
-                }
-            }
-        },
-        "/get/projects_2/tasks/geoDependence/price/": {
-            "post": {
-                "operationId": "GetProjects2TasksGeoDependencePrice",
-                "tags": [
-                    "Projects_2"
-                ],
-                "summary": "Получение цены проверки геозависимости задачи без создания проекта.",
-                "requestBody": {
-                    "content": {
-                        "application/json": {
-                            "schema": {
-                                "$ref": "Projects_2/Methods/Tasks/GeoDependence/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get"
-                            }
-                        }
-                    },
-                    "required": true
-                },
-                "responses": {
-                    "200": {
-                        "description": "",
-                        "content": {
-                            "application/json": {
-                                "schema": {
-                                    "oneOf": [
-                                        {
-                                            "allOf": [
-                                                {
-                                                    "type": "object",
-                                                    "properties": {
-                                                        "result": {
-                                                            "$ref": "Projects_2/Methods/Tasks/GeoDependence/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec"
                                                         }
                                                     },
                                                     "required": [

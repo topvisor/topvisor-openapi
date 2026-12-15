@@ -1,0 +1,122 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/Keywords_2.Methods.CollectAi.Brand.Price.Get",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "Keywords_2.Methods.CollectAi.Brand.Price.Get": {
+                "type": "object",
+                "properties": {
+                    "context": {
+                        "title": "Данные бренда для подбора запросов или промптов.",
+                        "allOf": [
+                            {
+                                "$ref": "../../../../../Keywords_2/Types/CollectAi/Context/Brand.json#/components/schemas/Keywords_2.Types.CollectAi.Context.Brand"
+                            }
+                        ]
+                    },
+                    "target_service": {
+                        "default": "keywords_ai"
+                    },
+                    "qualifiers": {
+                        "title": "Определители моделей и регионов для запуска задач.",
+                        "allOf": [
+                            {
+                                "$ref": "../../../../../Keywords_2/Types/CollectAi/Qualifiers.json#/components/schemas/Keywords_2.Types.CollectAi.Qualifiers"
+                            }
+                        ]
+                    },
+                    "keywords": {
+                        "title": "Список исходных запросов.",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "keywords_minus": {
+                        "title": "Минус фразы (только для searcher_key = 0 и searcher_key = 1).",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "to_group_id": {
+                        "title": "Id группы для размещения подобранных запросов или промптов.",
+                        "description": "Можно указывать только при `in_one_group` = `true`.",
+                        "nullable": true,
+                        "type": "integer"
+                    },
+                    "in_one_group": {
+                        "title": "Собирать все результаты в одну группу.",
+                        "type": "boolean"
+                    },
+                    "to_id": {
+                        "title": "Id папки для новых групп.",
+                        "type": "integer"
+                    },
+                    "to_type": {
+                        "nullable": true,
+                        "default": "in_folder_last",
+                        "allOf": [
+                            {
+                                "$ref": "../../../../../Keywords_2/Types/Collect/ToType.json#/components/schemas/Keywords_2.Types.Collect.ToType"
+                            }
+                        ]
+                    },
+                    "project_id": {
+                        "title": "ID проекта.",
+                        "type": "integer"
+                    }
+                },
+                "required": [
+                    "context",
+                    "qualifiers",
+                    "keywords",
+                    "project_id"
+                ],
+                "title": "Получение стоимости подбора по бренду с помощью AI."
+            },
+            "Keywords_2.Methods.CollectAi.Brand.Price.Get.Exec": {
+                "title": "Информация о стоимости запуска подбора с помощью AI.",
+                "type": "object",
+                "properties": {
+                    "pricesByUsers": {
+                        "type": "object",
+                        "additionalProperties": {
+                            "type": "object",
+                            "properties": {
+                                "price": {
+                                    "type": "number"
+                                },
+                                "priceOriginal": {
+                                    "type": "number"
+                                },
+                                "qualifiers": {
+                                    "type": "array",
+                                    "items": {
+                                        "$ref": "../../../../../Keywords_2/Types/CollectAi/Qualifier.json#/components/schemas/Keywords_2.Types.CollectAi.Qualifier"
+                                    }
+                                },
+                                "comment": {
+                                    "type": "string"
+                                }
+                            },
+                            "required": [
+                                "price",
+                                "priceOriginal",
+                                "qualifiers",
+                                "comment"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "pricesByUsers"
+                ]
+            }
+        }
+    }
+}

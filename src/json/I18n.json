@@ -55,6 +55,9 @@
             "Footer": {
                 "$ref": "I18n/Footer.json#/components/schemas/I18n.Footer"
             },
+            "Forms": {
+                "$ref": "I18n/Forms.json#/components/schemas/I18n.Forms"
+            },
             "Indexing": {
                 "$ref": "I18n/Indexing.json#/components/schemas/I18n.Indexing"
             },

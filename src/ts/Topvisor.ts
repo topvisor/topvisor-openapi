@@ -2278,6 +2278,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
+    /** Создание задачи на проверку геозависимости. */
+    "/add/projects_2/tasks/geoDependence/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AddProjects2TasksGeoDependence"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
     /** Создание задачи на индексацию. */
     "/add/projects_2/tasks/indexing/": {
         parameters: {
@@ -2635,6 +2652,40 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
+    /** Постановка задачи на подбор по бренду с помощью AI. */
+    "/edit/keywords_2/collectAi/brand/go/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["EditKeywords2CollectAiBrandGo"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
+    /** Получение стоимости подбора по бренду с помощью AI. */
+    "/get/keywords_2/collectAi/brand/price/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GetKeywords2CollectAiBrandPrice"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
     /** Копирование запросов в другой проект. */
     "/edit/keywords_2/keywords/export/toProject/": {
         parameters: {
@@ -2722,7 +2773,7 @@ export interface paths {
     };  
     /**
      * Экспорт регионов (CSV).
-     * @description - searcher_key, name_or_key (название или код)[, country_code (2 буквенный код страны), lang, device, depth]
+     * @description - searcher_key, name_or_key (название или код)[, country_code (2 буквенный код страны), lang, device, depth, region_alt]
      */
     "/get/positions_2/searchers/regions/export/": {
         parameters: {
@@ -2768,6 +2819,23 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["EditPositions2SearchersRegionsSort"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
+    /** Получение цены проверки геозависимости задачи без создания проекта. */
+    "/get/projects_2/tasks/geoDependence/price/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GetProjects2TasksGeoDependencePrice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -6238,6 +6306,31 @@ export interface operations {
             };
         };
     };
+    AddProjects2TasksGeoDependence: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Projects_2/Methods/Tasks/GeoDependence/Add.ts').components['schemas']['Projects_2.Methods.Tasks.GeoDependence.Add'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Projects_2/Methods/Tasks/GeoDependence/Add.ts').components['schemas']['Projects_2.Methods.Tasks.GeoDependence.Add.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
     AddProjects2TasksIndexing: {
         parameters: {
             query?: never;
@@ -6771,6 +6864,56 @@ export interface operations {
             };
         };
     };
+    EditKeywords2CollectAiBrandGo: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Keywords_2/Methods/CollectAi/Brand/Go/Edit.ts').components['schemas']['Keywords_2.Methods.CollectAi.Brand.Go.Edit'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Keywords_2/Methods/CollectAi/Brand/Go/Edit.ts').components['schemas']['Keywords_2.Methods.CollectAi.Brand.Go.Edit.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
+    GetKeywords2CollectAiBrandPrice: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Keywords_2/Methods/CollectAi/Brand/Price/Get.ts').components['schemas']['Keywords_2.Methods.CollectAi.Brand.Price.Get'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Keywords_2/Methods/CollectAi/Brand/Price/Get.ts').components['schemas']['Keywords_2.Methods.CollectAi.Brand.Price.Get.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
     EditKeywords2KeywordsExportToProject: {
         parameters: {
             query?: never;
@@ -6968,6 +7111,31 @@ export interface operations {
                 content: {
                     "application/json": ({
                         result: import('./Positions_2/Methods/Searchers/Regions/Sort/Edit.ts').components['schemas']['Positions_2.Methods.Searchers.Regions.Sort.Edit.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
+    GetProjects2TasksGeoDependencePrice: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Projects_2/Methods/Tasks/GeoDependence/Price/Get.ts').components['schemas']['Projects_2.Methods.Tasks.GeoDependence.Price.Get'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Projects_2/Methods/Tasks/GeoDependence/Price/Get.ts').components['schemas']['Projects_2.Methods.Tasks.GeoDependence.Price.Get.Exec'];
                     } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
                 };
             };

@@ -14,25 +14,26 @@ export interface components {
              * @default true
              */
             apply_discount?: boolean;
-            /** Список исходных запросов. */
-            keywords: unknown[];
+            /** @default keywords */
+            target_service?: unknown;
             /** Объекты определителей настроек ПС и регионов. */
             qualifiers: import('../../../Types/Collect/Qualifiers.ts').components['schemas']['Keywords_2.Types.Collect.Qualifiers'];
+            currency?: import('../../../../TV/API/Types/Currency.ts').components['schemas']['TV.API.Types.Currency'] | null;
+            /** Список исходных запросов. */
+            keywords: string[];
             /** Минус фразы (только для searcher_key = 0 и searcher_key = 1). */
-            keywords_minus?: unknown[];
+            keywords_minus?: string[];
             /**
-             * Id группы для размещения подобранных запросов.
+             * Id группы для размещения подобранных запросов или промптов.
              * @description Можно указывать только при `in_one_group` = `true`.
              */
             to_group_id?: number | null;
-            /** Собирать все запросы в одну группу. */
+            /** Собирать все результаты в одну группу. */
             in_one_group?: boolean;
             /** Id папки для новых групп. */
             to_id?: number;
             /** @default in_folder_last */
             to_type?: import('../../../Types/Collect/ToType.ts').components['schemas']['Keywords_2.Types.Collect.ToType'] | null;
-            currency?: import('../../../../TV/API/Types/Currency.ts').components['schemas']['TV.API.Types.Currency'] | null;
-            debug?: boolean | null;
             /** ID проекта. */
             project_id: number;
         };

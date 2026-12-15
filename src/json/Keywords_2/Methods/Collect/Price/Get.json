@@ -15,9 +15,8 @@
                         "default": true,
                         "type": "boolean"
                     },
-                    "keywords": {
-                        "title": "Список исходных запросов.",
-                        "type": "array"
+                    "target_service": {
+                        "default": "keywords"
                     },
                     "qualifiers": {
                         "title": "Объекты определителей настроек ПС и регионов.",
@@ -27,18 +26,36 @@
                             }
                         ]
                     },
+                    "currency": {
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../../TV/API/Types/Currency.json#/components/schemas/TV.API.Types.Currency"
+                            }
+                        ]
+                    },
+                    "keywords": {
+                        "title": "Список исходных запросов.",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
                     "keywords_minus": {
                         "title": "Минус фразы (только для searcher_key = 0 и searcher_key = 1).",
-                        "type": "array"
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
                     },
                     "to_group_id": {
-                        "title": "Id группы для размещения подобранных запросов.",
+                        "title": "Id группы для размещения подобранных запросов или промптов.",
                         "description": "Можно указывать только при `in_one_group` = `true`.",
                         "nullable": true,
                         "type": "integer"
                     },
                     "in_one_group": {
-                        "title": "Собирать все запросы в одну группу.",
+                        "title": "Собирать все результаты в одну группу.",
                         "type": "boolean"
                     },
                     "to_id": {
@@ -54,26 +71,14 @@
                             }
                         ]
                     },
-                    "currency": {
-                        "nullable": true,
-                        "allOf": [
-                            {
-                                "$ref": "../../../../TV/API/Types/Currency.json#/components/schemas/TV.API.Types.Currency"
-                            }
-                        ]
-                    },
-                    "debug": {
-                        "nullable": true,
-                        "type": "boolean"
-                    },
                     "project_id": {
                         "title": "ID проекта.",
                         "type": "integer"
                     }
                 },
                 "required": [
-                    "keywords",
                     "qualifiers",
+                    "keywords",
                     "project_id"
                 ],
                 "title": "Получение стоимости подбора запросов."

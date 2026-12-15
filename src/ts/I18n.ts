@@ -23,6 +23,7 @@ export interface components {
         Email: import('./I18n/Email.ts').components['schemas']['I18n.Email'];
         Fieldtemplates: import('./I18n/Fieldtemplates.ts').components['schemas']['I18n.Fieldtemplates'];
         Footer: import('./I18n/Footer.ts').components['schemas']['I18n.Footer'];
+        Forms: import('./I18n/Forms.ts').components['schemas']['I18n.Forms'];
         Indexing: import('./I18n/Indexing.ts').components['schemas']['I18n.Indexing'];
         Informer: import('./I18n/Informer.ts').components['schemas']['I18n.Informer'];
         Keywords: import('./I18n/Keywords.ts').components['schemas']['I18n.Keywords'];
