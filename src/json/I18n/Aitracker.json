@@ -22,6 +22,14 @@
                         "const": "Checking for mentions in AI",
                         "readOnly": true
                     },
+                    "web_search": {
+                        "const": "web search",
+                        "readOnly": true
+                    },
+                    "Web_search_unsupported": {
+                        "const": "Web search is unavailable for {{ $model }}",
+                        "readOnly": true
+                    },
                     "Model_Yandex_Alice": {
                         "const": "Yandex Alice",
                         "readOnly": true
@@ -311,6 +319,8 @@
                     "English",
                     "Russian",
                     "Ai_tracker_bank_info",
+                    "web_search",
+                    "Web_search_unsupported",
                     "Model_Yandex_Alice",
                     "First_you_need_to_enter_the_brand_name",
                     "Brand_information",

@@ -15,6 +15,10 @@ export interface components {
             /** @constant */
             readonly Ai_tracker_bank_info: "Checking for mentions in AI";
             /** @constant */
+            readonly web_search: "web search";
+            /** @constant */
+            readonly Web_search_unsupported: "Web search is unavailable for {{ $model }}";
+            /** @constant */
             readonly Model_Yandex_Alice: "Yandex Alice";
             /** @constant */
             readonly First_you_need_to_enter_the_brand_name: "First you need to enter the brand name";

@@ -7318,6 +7318,21 @@ components:
             need set qualifiers:
               - date
               - model_key
+    AiTracker_2.Types.Settings.ModelSettings:
+      type: object
+      properties:
+        model: {}
+        web_search:
+          type: boolean
+      required:
+        - model
+        - web_search
+      title: Настройки проверки для одной модели ИИ.
+    AiTracker_2.Types.Settings.ModelsSettings:
+      type: array
+      items:
+        $ref: '#/components/schemas/AiTracker_2.Types.Settings.ModelSettings'
+      title: Список настроек моделей ИИ.
     AiTracker_2.Methods.Settings.Edit:
       type: object
       properties:
@@ -7328,6 +7343,10 @@ components:
         models_keys:
           title: Список моделей ИИ.
           nullable: true
+        models_settings:
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/AiTracker_2.Types.Settings.ModelsSettings'
         context_lang:
           title: 'Настройки контекста: Язык.'
           nullable: true
@@ -7371,6 +7390,10 @@ components:
         models_keys:
           type: array
           items: {}
+        models_settings:
+          type: array
+          items:
+            $ref: '#/components/schemas/AiTracker_2.Types.Settings.ModelSettings'
         context_lang:
           type: string
         context_location:
@@ -7389,13 +7412,19 @@ components:
               key: {}
               enabled:
                 type: integer
+              available_settings_names:
+                type: array
+                items:
+                  type: string
             required:
               - name
               - key
               - enabled
+              - available_settings_names
       required:
         - project_id
         - models_keys
+        - models_settings
         - context_lang
         - context_location
         - context_custom
@@ -11489,6 +11518,8 @@ components:
           nullable: true
         ai_tracker_models_keys:
           type: array
+          nullable: true
+        ai_tracker_models_settings:
           nullable: true
         ai_tracker_context_lang:
           nullable: true

@@ -18,6 +18,7 @@ export interface components {
         "AiTracker_2.Methods.Settings.Get.Exec": {
             project_id: number;
             models_keys: unknown[];
+            models_settings: import('../../Types/Settings/ModelSettings.ts').components['schemas']['AiTracker_2.Types.Settings.ModelSettings'][];
             context_lang: string;
             context_location: string;
             context_custom: string;
@@ -26,6 +27,7 @@ export interface components {
                 name: string;
                 key: unknown;
                 enabled: number;
+                available_settings_names: string[];
             }[];
         } | null;
     };

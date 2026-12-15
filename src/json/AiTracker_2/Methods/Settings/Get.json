@@ -36,6 +36,12 @@
                         "type": "array",
                         "items": {}
                     },
+                    "models_settings": {
+                        "type": "array",
+                        "items": {
+                            "$ref": "../../../AiTracker_2/Types/Settings/ModelSettings.json#/components/schemas/AiTracker_2.Types.Settings.ModelSettings"
+                        }
+                    },
                     "context_lang": {
                         "type": "string"
                     },
@@ -59,12 +65,19 @@
                                 "key": {},
                                 "enabled": {
                                     "type": "integer"
+                                },
+                                "available_settings_names": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
                                 }
                             },
                             "required": [
                                 "name",
                                 "key",
-                                "enabled"
+                                "enabled",
+                                "available_settings_names"
                             ]
                         }
                     }
@@ -72,6 +85,7 @@
                 "required": [
                     "project_id",
                     "models_keys",
+                    "models_settings",
                     "context_lang",
                     "context_location",
                     "context_custom",

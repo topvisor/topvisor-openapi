@@ -16,6 +16,7 @@ export interface components {
             strict?: boolean | null;
             /** Список моделей ИИ. */
             models_keys?: unknown;
+            models_settings?: import('../../Types/Settings/ModelsSettings.ts').components['schemas']['AiTracker_2.Types.Settings.ModelsSettings'] | null;
             /** Настройки контекста: Язык. */
             context_lang?: string | null;
             /** Настройки контекста: Регион. */

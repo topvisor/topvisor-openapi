@@ -104,6 +104,7 @@ export interface components {
             ai_tracker_brand_name?: any;
             ai_tracker_brand_description?: any;
             ai_tracker_models_keys?: unknown[] | null;
+            ai_tracker_models_settings?: any;
             ai_tracker_context_lang?: any;
             ai_tracker_context_location?: any;
             ai_tracker_summary_count_mentioned?: any;

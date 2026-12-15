@@ -1,0 +1,19 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/AiTracker_2.Types.Settings.ModelsSettings",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "AiTracker_2.Types.Settings.ModelsSettings": {
+                "type": "array",
+                "items": {
+                    "$ref": "../../../AiTracker_2/Types/Settings/ModelSettings.json#/components/schemas/AiTracker_2.Types.Settings.ModelSettings"
+                },
+                "title": "Список настроек моделей ИИ."
+            }
+        }
+    }
+}

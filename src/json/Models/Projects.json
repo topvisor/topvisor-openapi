@@ -315,6 +315,9 @@
                         "type": "array",
                         "nullable": true
                     },
+                    "ai_tracker_models_settings": {
+                        "nullable": true
+                    },
                     "ai_tracker_context_lang": {
                         "nullable": true
                     },

@@ -19,6 +19,14 @@
                         "title": "Список моделей ИИ.",
                         "nullable": true
                     },
+                    "models_settings": {
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../AiTracker_2/Types/Settings/ModelsSettings.json#/components/schemas/AiTracker_2.Types.Settings.ModelsSettings"
+                            }
+                        ]
+                    },
                     "context_lang": {
                         "title": "Настройки контекста: Язык.",
                         "nullable": true,
