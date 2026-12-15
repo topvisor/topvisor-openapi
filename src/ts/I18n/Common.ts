@@ -1009,7 +1009,7 @@ export interface components {
             /** @constant */
             readonly Unique: "Unique";
             /** @constant */
-            readonly Pick_up: "Search";
+            readonly Research: "Research";
             /** @constant */
             readonly Popup_go_text_before_price: "Project owner will be charged";
             /** @constant */

@@ -2000,8 +2000,8 @@
                         "const": "Unique",
                         "readOnly": true
                     },
-                    "Pick_up": {
-                        "const": "Search",
+                    "Research": {
+                        "const": "Research",
                         "readOnly": true
                     },
                     "Popup_go_text_before_price": {
@@ -2543,7 +2543,7 @@
                     "Knowledge_base",
                     "AllowCookies",
                     "Unique",
-                    "Pick_up",
+                    "Research",
                     "Popup_go_text_before_price",
                     "To_project",
                     "Recipient_email",

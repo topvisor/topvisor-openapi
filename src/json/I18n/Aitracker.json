@@ -305,10 +305,6 @@
                     "Mentions_description": {
                         "const": "Mentions are how much your brand is mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on mentions →</a>",
                         "readOnly": true
-                    },
-                    "Research": {
-                        "const": "Research",
-                        "readOnly": true
                     }
                 },
                 "required": [
@@ -384,8 +380,7 @@
                     "Answer_in_html",
                     "Delete_group_warning",
                     "Visibility_description",
-                    "Mentions_description",
-                    "Research"
+                    "Mentions_description"
                 ]
             }
         }
