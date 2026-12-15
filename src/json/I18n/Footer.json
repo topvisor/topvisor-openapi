@@ -146,6 +146,10 @@
                         "const": "Branding",
                         "readOnly": true
                     },
+                    "Kvartirnik": {
+                        "const": "Topvisor Meetup 2027",
+                        "readOnly": true
+                    },
                     "Sales": {
                         "const": "Sales",
                         "readOnly": true
