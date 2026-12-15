@@ -77,7 +77,7 @@ export interface components {
             /** @constant */
             readonly Brand: "Branding";
             /** @constant */
-            readonly Kvartirnik?: "Topvisor Meetup 2027";
+            readonly Meetup?: "Topvisor Meetup 2027";
             /** @constant */
             readonly Sales: "Sales";
             /** @constant */
