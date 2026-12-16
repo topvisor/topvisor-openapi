@@ -290,10 +290,6 @@
                         "const": "Certified by Ministry of Communications of Russia",
                         "readOnly": true
                     },
-                    "Friends": {
-                        "const": "Our Friends",
-                        "readOnly": true
-                    },
                     "Trademark": {
                         "const": "Trademark",
                         "readOnly": true
@@ -411,7 +407,6 @@
                     "Cookie_policy",
                     "Payment_methods",
                     "Mincom_accreditation",
-                    "Friends",
                     "Trademark",
                     "included_into_Russian_software_register",
                     "Contract_public_offer",

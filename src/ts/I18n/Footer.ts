@@ -149,8 +149,6 @@ export interface components {
             /** @constant */
             readonly Mincom_accreditation: "Certified by Ministry of Communications of Russia";
             /** @constant */
-            readonly Friends: "Our Friends";
-            /** @constant */
             readonly Trademark: "Trademark";
             /** @constant */
             readonly included_into_Russian_software_register: "included into Russian software register";
