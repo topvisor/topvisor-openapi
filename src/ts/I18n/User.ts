@@ -163,9 +163,9 @@ export interface components {
             /** @constant */
             readonly Email_exists3: "This email already exists. <br>In order to link it to this account enter your password from ";
             /** @constant */
-            readonly Join_email: "Join e-mail";
+            readonly Join_email: "Join email";
             /** @constant */
-            readonly Enter_password_for_email: "Enter password for this e-mail";
+            readonly Enter_password_for_email: "Enter password for this email";
             /** @constant */
             readonly Email_changed_from_to: "Your email address has been successfully changed from ";
             /** @constant */

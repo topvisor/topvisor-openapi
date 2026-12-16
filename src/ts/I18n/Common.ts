@@ -249,7 +249,7 @@ export interface components {
             /** @constant */
             readonly Creating: "Creating...";
             /** @constant */
-            readonly Enter_valid_email_notice: "Enter a valid E-mail address";
+            readonly Enter_valid_email_notice: "Enter a valid Email address";
             /** @constant */
             readonly No_account_sign_up: "No account? <a href=\".\" data-to-view=\"{{ toViewReg }}\">Sign up</a>";
             /** @constant */

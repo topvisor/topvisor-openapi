@@ -481,7 +481,7 @@
                         "readOnly": true
                     },
                     "Enter_valid_email_notice": {
-                        "const": "Enter a valid E-mail address",
+                        "const": "Enter a valid Email address",
                         "readOnly": true
                     },
                     "No_account_sign_up": {

@@ -319,11 +319,11 @@
                         "readOnly": true
                     },
                     "Join_email": {
-                        "const": "Join e-mail",
+                        "const": "Join email",
                         "readOnly": true
                     },
                     "Enter_password_for_email": {
-                        "const": "Enter password for this e-mail",
+                        "const": "Enter password for this email",
                         "readOnly": true
                     },
                     "Email_changed_from_to": {
