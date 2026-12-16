@@ -353,6 +353,8 @@ export interface components {
             /** @constant */
             readonly Value: "Value";
             /** @constant */
+            readonly Values: "Values";
+            /** @constant */
             readonly Hide: "Hide";
             /** @constant */
             readonly Display: "Display";

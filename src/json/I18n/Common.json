@@ -688,6 +688,10 @@
                         "const": "Value",
                         "readOnly": true
                     },
+                    "Values": {
+                        "const": "Values",
+                        "readOnly": true
+                    },
                     "Hide": {
                         "const": "Hide",
                         "readOnly": true
@@ -2217,6 +2221,7 @@
                     "Changes",
                     "Change",
                     "Value",
+                    "Values",
                     "Hide",
                     "Display",
                     "Displaying",
