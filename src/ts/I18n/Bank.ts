@@ -149,8 +149,6 @@ export interface components {
             /** @constant */
             readonly Account_plan: "Account (Pricing plan)";
             /** @constant */
-            readonly Plan_discount: "You save";
-            /** @constant */
             readonly discount: "you save";
             /** @constant */
             readonly Discount: "You save";
@@ -172,8 +170,6 @@ export interface components {
             readonly Extending_subscription_failed: "Subscription failed to renew";
             /** @constant */
             readonly Extending_plan_notice: "To restart your subscription ";
-            /** @constant */
-            readonly Tariff_choose_plan: "Choose a plan that works for you and save up to ";
             /** @constant */
             readonly Tariff_next_plan: "Next plan";
             /** @constant */
@@ -228,12 +224,6 @@ export interface components {
             readonly Inform_choose_plan: "You can choose the right plan straight away after ";
             /** @constant */
             readonly register: "signup";
-            /** @constant */
-            readonly Move_to_plan: "Choose the right plan for your business on ";
-            /** @constant */
-            readonly bank_page: "billing page";
-            /** @constant */
-            readonly inform_updates_per_month: " rank updates per month";
             /** @constant */
             readonly Tariff_balance_activation: "Pricing plan fee";
             /** @constant */
@@ -572,10 +562,6 @@ export interface components {
             readonly Invoice: "Invoice";
             /** @constant */
             readonly Start_for_free: "Start for free";
-            /** @constant */
-            readonly View_all_pricing_1: "View full";
-            /** @constant */
-            readonly View_all_pricing_2: "pricing";
             /** @constant */
             readonly Faster_payments_system: "Faster payments system";
             /** @constant */

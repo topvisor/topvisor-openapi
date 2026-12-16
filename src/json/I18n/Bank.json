@@ -290,10 +290,6 @@
                         "const": "Account (Pricing plan)",
                         "readOnly": true
                     },
-                    "Plan_discount": {
-                        "const": "You save",
-                        "readOnly": true
-                    },
                     "discount": {
                         "const": "you save",
                         "readOnly": true
@@ -336,10 +332,6 @@
                     },
                     "Extending_plan_notice": {
                         "const": "To restart your subscription ",
-                        "readOnly": true
-                    },
-                    "Tariff_choose_plan": {
-                        "const": "Choose a plan that works for you and save up to ",
                         "readOnly": true
                     },
                     "Tariff_next_plan": {
@@ -448,18 +440,6 @@
                     },
                     "register": {
                         "const": "signup",
-                        "readOnly": true
-                    },
-                    "Move_to_plan": {
-                        "const": "Choose the right plan for your business on ",
-                        "readOnly": true
-                    },
-                    "bank_page": {
-                        "const": "billing page",
-                        "readOnly": true
-                    },
-                    "inform_updates_per_month": {
-                        "const": " rank updates per month",
                         "readOnly": true
                     },
                     "Tariff_balance_activation": {
@@ -1138,14 +1118,6 @@
                         "const": "Start for free",
                         "readOnly": true
                     },
-                    "View_all_pricing_1": {
-                        "const": "View full",
-                        "readOnly": true
-                    },
-                    "View_all_pricing_2": {
-                        "const": "pricing",
-                        "readOnly": true
-                    },
                     "Faster_payments_system": {
                         "const": "Faster payments system",
                         "readOnly": true
@@ -1292,7 +1264,6 @@
                     "Referrals_transfer_from_referral_to_bonus_balance",
                     "New_referral_email_title",
                     "Account_plan",
-                    "Plan_discount",
                     "discount",
                     "Discount",
                     "plan_month",
@@ -1304,7 +1275,6 @@
                     "plan_payment",
                     "Extending_subscription_failed",
                     "Extending_plan_notice",
-                    "Tariff_choose_plan",
                     "Tariff_next_plan",
                     "Tariff_text",
                     "Billing_operations",
@@ -1332,9 +1302,6 @@
                     "Service_competitors",
                     "Inform_choose_plan",
                     "register",
-                    "Move_to_plan",
-                    "bank_page",
-                    "inform_updates_per_month",
                     "Tariff_balance_activation",
                     "Prepaid_months",
                     "paid_earlier",
@@ -1495,8 +1462,6 @@
                     "Software",
                     "Invoice",
                     "Start_for_free",
-                    "View_all_pricing_1",
-                    "View_all_pricing_2",
                     "Faster_payments_system",
                     "Digital_ruble",
                     "QR_code",
