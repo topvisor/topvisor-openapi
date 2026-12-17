@@ -9,7 +9,7 @@ export interface components {
     schemas: {
         "I18n.Thundo": {
             /** @constant */
-            readonly Og_title: "Thunder is coming";
+            readonly Og_title?: "Thundo";
             /** @constant */
             readonly Og_description: "Fasten your seatbelts, we're about to transform the view of how to do SEO!";
             /** @constant */

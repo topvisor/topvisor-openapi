@@ -11,7 +11,7 @@
                 "type": "object",
                 "properties": {
                     "Og_title": {
-                        "const": "Thunder is coming",
+                        "const": "Thundo",
                         "readOnly": true
                     },
                     "Og_description": {
@@ -32,7 +32,6 @@
                     }
                 },
                 "required": [
-                    "Og_title",
                     "Og_description",
                     "Visibility_volume_warning"
                 ]
