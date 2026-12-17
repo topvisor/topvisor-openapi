@@ -7091,6 +7091,7 @@ components:
         - BETWEEN
         - STARTS_WITH
         - CONTAINS
+        - CONTAINS_FULLTEXT
         - DOES_NOT_CONTAIN
         - REGEXP
         - NOT_REGEXP
@@ -7108,12 +7109,14 @@ components:
         - Between
         - StartsWith
         - Like
+        - ContainsFullText
         - NotLike
         - Regexp
         - NotRegexp
         - IsNull
         - IsNotNull
       x-enum-descriptions:
+        - null
         - null
         - null
         - null
