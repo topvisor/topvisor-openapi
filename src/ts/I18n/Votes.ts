@@ -13,7 +13,7 @@ export interface components {
             /** @constant */
             readonly Message_after_good_vote: "Thanks for the feedback! You can leave a comment below, but it's optional. You may write something nice.";
             /** @constant */
-            readonly Message_after_bad_vote: "Напишите, что вы искали, — мы поможем вам, а также постараемся добавить это в руководство.";
+            readonly Message_after_bad_vote: "Let us know what you were looking for — we'll help you out and also try to add it to the guide.";
             /** @constant */
             readonly Question_after_good_vote: "What did you like most?";
             /** @constant */
