@@ -33,6 +33,8 @@ export interface components {
             /** @constant */
             readonly The_research_showed_zero_results: "The research showed zero results. Why this could have happened: <br>\n\t<ul>\n\t\t<li>The source has no phrases matching your research criteria</li>\n    \t<li>Too many negative keywords were specified</li>\n    \t<li>Keyword belong to the category <a href=\"/support/research/#no-keywords\" target=\"_blank\">prohibited or restricted by advertising policies</a></li>\n\t</ul>\n\tLearn more about <a href=\"/support/research/#\" target=\"_blank\">Keyword Research</a>";
             /** @constant */
+            readonly No_search_suggestions: "The research showed zero results. This could happen because the selected sources don't have\n\tany matching phrases based on the specified researching parameters. Learn more about\n\t<a href=\"/support/suggestions/\" target=\"_blank\">Search suggestions</a>";
+            /** @constant */
             readonly Removing_implicit_duplicates: "Removing implicit duplicates";
             /** @constant */
             readonly Removing_duplicates: "Removing duplicates";

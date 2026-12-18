@@ -58,6 +58,10 @@
                         "const": "The research showed zero results. Why this could have happened: <br>\n\t<ul>\n\t\t<li>The source has no phrases matching your research criteria</li>\n    \t<li>Too many negative keywords were specified</li>\n    \t<li>Keyword belong to the category <a href=\"/support/research/#no-keywords\" target=\"_blank\">prohibited or restricted by advertising policies</a></li>\n\t</ul>\n\tLearn more about <a href=\"/support/research/#\" target=\"_blank\">Keyword Research</a>",
                         "readOnly": true
                     },
+                    "No_search_suggestions": {
+                        "const": "The research showed zero results. This could happen because the selected sources don't have\n\tany matching phrases based on the specified researching parameters. Learn more about\n\t<a href=\"/support/suggestions/\" target=\"_blank\">Search suggestions</a>",
+                        "readOnly": true
+                    },
                     "Removing_implicit_duplicates": {
                         "const": "Removing implicit duplicates",
                         "readOnly": true
@@ -140,6 +144,7 @@
                     "Relevant_check",
                     "Geo_dependence_check",
                     "The_research_showed_zero_results",
+                    "No_search_suggestions",
                     "Removing_implicit_duplicates",
                     "Removing_duplicates",
                     "Results",
