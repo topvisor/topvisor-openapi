@@ -257,15 +257,9 @@
                     },
                     "AI_TRACKER_WEB_SEARCH_K": {
                         "title": "Коэффициенты доплаты за веб-поиск к базовой цене ИИ-Трекера.",
-                        "description": "Ключ `other` задаёт коэффициент для моделей без отдельного тарифа.",
                         "readOnly": true,
-                        "default": {
-                            "other": 10000
-                        },
-                        "type": "object",
-                        "additionalProperties": {
-                            "type": "number"
-                        }
+                        "default": 10000,
+                        "type": "number"
                     },
                     "TARIFF_NAMES": {
                         "title": "Список тарифных планов.",

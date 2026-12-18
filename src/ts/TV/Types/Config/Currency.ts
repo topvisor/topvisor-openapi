@@ -216,14 +216,9 @@ export interface components {
             readonly AI_TRACKER_COMPETITOR_COST: number;
             /**
              * Коэффициенты доплаты за веб-поиск к базовой цене ИИ-Трекера.
-             * @description Ключ `other` задаёт коэффициент для моделей без отдельного тарифа.
-             * @default {
-             *       "other": 10000
-             *     }
+             * @default 10000
              */
-            readonly AI_TRACKER_WEB_SEARCH_K: {
-                [key: string]: number;
-            };
+            readonly AI_TRACKER_WEB_SEARCH_K: number;
             /**
              * Список тарифных планов.
              * @default [
