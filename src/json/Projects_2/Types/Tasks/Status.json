@@ -10,16 +10,19 @@
             "Projects_2.Types.Tasks.Status": {
                 "type": "string",
                 "enum": [
+                    "in_queue",
                     "ongoing",
                     "completed"
                 ],
                 "x-enum-varnames": [
+                    "InQueue",
                     "Ongoing",
                     "Completed"
                 ],
                 "x-enum-descriptions": [
-                    "В процессе.",
-                    "Завершена."
+                    "Постановка задачи.",
+                    "Задача на проверке.",
+                    "Проверка завершена."
                 ],
                 "title": "Статус задачи."
             }

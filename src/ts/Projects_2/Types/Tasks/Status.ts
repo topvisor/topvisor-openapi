@@ -11,7 +11,7 @@ export interface components {
          * Статус задачи.
          * @enum {string}
          */
-        "Projects_2.Types.Tasks.Status": "ongoing" | "completed";
+        "Projects_2.Types.Tasks.Status": "in_queue" | "ongoing" | "completed";
     };
     responses: never;
     parameters: never;
