@@ -9207,6 +9207,59 @@
                 }
             }
         },
+        "/add/projects_2/tasks/keywords/collectAi/": {
+            "post": {
+                "operationId": "AddProjects2TasksKeywordsCollectAi",
+                "tags": [
+                    "Projects_2"
+                ],
+                "summary": "Создание задачи на подбор промптов в Тулбоксе.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Projects_2/Methods/Tasks/Keywords/CollectAi/Add.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.CollectAi.Add"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Projects_2/Methods/Tasks/Keywords/CollectAi/Add.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.CollectAi.Add.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/get/projects_2/tasks/relevants/price/": {
             "post": {
                 "operationId": "GetProjects2TasksRelevantsPrice",
@@ -9450,6 +9503,59 @@
                                                     "properties": {
                                                         "result": {
                                                             "$ref": "Projects_2/Methods/Tasks/Keywords/Collect/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.Collect.Price.Get.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/get/projects_2/tasks/keywords/collectAi/price/": {
+            "post": {
+                "operationId": "GetProjects2TasksKeywordsCollectAiPrice",
+                "tags": [
+                    "Projects_2"
+                ],
+                "summary": "Получить стоимость подбора промптов в Тулбоксе.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "Projects_2/Methods/Tasks/Keywords/CollectAi/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "Projects_2/Methods/Tasks/Keywords/CollectAi/Price/Get.json#/components/schemas/Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get.Exec"
                                                         }
                                                     },
                                                     "required": [

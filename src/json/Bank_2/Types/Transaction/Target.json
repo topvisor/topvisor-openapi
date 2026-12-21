@@ -34,6 +34,7 @@
                     "webScreens",
                     "wordstat",
                     "wordstatAi",
+                    "wordstatAiToolbox",
                     "wordstatToolbox"
                 ],
                 "x-enum-varnames": [
@@ -61,6 +62,7 @@
                     "WebScreens",
                     "Wordstat",
                     "WordstatAi",
+                    "WordstatAiToolbox",
                     "WordstatToolbox"
                 ],
                 "x-enum-descriptions": [
@@ -88,6 +90,7 @@
                     "Скриншоты веб-страниц.",
                     "Подбор слов.",
                     "Подбор запросов или промптов с помощью AI.",
+                    "Подбор промптов по бренду в Тулбоксе.",
                     "Подбор слов в тулбоксе."
                 ],
                 "title": "Назначение транзакции списания/пополнения в банке."

@@ -1,0 +1,39 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get": {
+                "type": "object",
+                "properties": {
+                    "keywords": {
+                        "title": "Темы для подбора промптов.",
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "qualifiers": {
+                        "allOf": [
+                            {
+                                "$ref": "../../../../../../Keywords_2/Types/CollectAi/Qualifiers.json#/components/schemas/Keywords_2.Types.CollectAi.Qualifiers"
+                            }
+                        ]
+                    }
+                },
+                "required": [
+                    "keywords",
+                    "qualifiers"
+                ],
+                "title": "Получить стоимость подбора промптов в Тулбоксе."
+            },
+            "Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get.Exec": {
+                "type": "number"
+            }
+        }
+    }
+}

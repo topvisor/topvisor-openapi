@@ -684,6 +684,14 @@
                         "const": "Change",
                         "readOnly": true
                     },
+                    "Edit": {
+                        "const": "Edit",
+                        "readOnly": true
+                    },
+                    "Text": {
+                        "const": "Text",
+                        "readOnly": true
+                    },
                     "Value": {
                         "const": "Value",
                         "readOnly": true
@@ -1936,6 +1944,10 @@
                         "const": "Invalid URL format",
                         "readOnly": true
                     },
+                    "Invalid_json": {
+                        "const": "Invalid JSON",
+                        "readOnly": true
+                    },
                     "Access_settings": {
                         "const": "Access settings",
                         "readOnly": true
@@ -2220,6 +2232,8 @@
                     "Off",
                     "Changes",
                     "Change",
+                    "Edit",
+                    "Text",
                     "Value",
                     "Values",
                     "Hide",
@@ -2531,6 +2545,7 @@
                     "Bar_pin",
                     "Count",
                     "Invalid_url",
+                    "Invalid_json",
                     "Access_settings",
                     "Hide_access_settings",
                     "Sort",

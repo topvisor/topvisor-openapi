@@ -351,6 +351,10 @@ export interface components {
             /** @constant */
             readonly Change: "Change";
             /** @constant */
+            readonly Edit: "Edit";
+            /** @constant */
+            readonly Text: "Text";
+            /** @constant */
             readonly Value: "Value";
             /** @constant */
             readonly Values: "Values";
@@ -976,6 +980,8 @@ export interface components {
             readonly Count: "Number";
             /** @constant */
             readonly Invalid_url: "Invalid URL format";
+            /** @constant */
+            readonly Invalid_json: "Invalid JSON";
             /** @constant */
             readonly Access_settings: "Access settings";
             /** @constant */

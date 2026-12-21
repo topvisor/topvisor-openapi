@@ -2876,6 +2876,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
+    /** Создание задачи на подбор промптов в Тулбоксе. */
+    "/add/projects_2/tasks/keywords/collectAi/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["AddProjects2TasksKeywordsCollectAi"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
     /** Получение цены проверки релевантности задачи без создания проекта. */
     "/get/projects_2/tasks/relevants/price/": {
         parameters: {
@@ -2955,6 +2972,23 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["GetProjects2TasksKeywordsCollectPrice"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
+    /** Получить стоимость подбора промптов в Тулбоксе. */
+    "/get/projects_2/tasks/keywords/collectAi/price/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GetProjects2TasksKeywordsCollectAiPrice"];
         delete?: never;
         options?: never;
         head?: never;
@@ -7191,6 +7225,31 @@ export interface operations {
             };
         };
     };
+    AddProjects2TasksKeywordsCollectAi: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Projects_2/Methods/Tasks/Keywords/CollectAi/Add.ts').components['schemas']['Projects_2.Methods.Tasks.Keywords.CollectAi.Add'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Projects_2/Methods/Tasks/Keywords/CollectAi/Add.ts').components['schemas']['Projects_2.Methods.Tasks.Keywords.CollectAi.Add.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
     GetProjects2TasksRelevantsPrice: {
         parameters: {
             query?: never;
@@ -7311,6 +7370,31 @@ export interface operations {
                 content: {
                     "application/json": ({
                         result: import('./Projects_2/Methods/Tasks/Keywords/Collect/Price/Get.ts').components['schemas']['Projects_2.Methods.Tasks.Keywords.Collect.Price.Get.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                };
+            };
+        };
+    };
+    GetProjects2TasksKeywordsCollectAiPrice: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./Projects_2/Methods/Tasks/Keywords/CollectAi/Price/Get.ts').components['schemas']['Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./Projects_2/Methods/Tasks/Keywords/CollectAi/Price/Get.ts').components['schemas']['Projects_2.Methods.Tasks.Keywords.CollectAi.Price.Get.Exec'];
                     } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
                 };
             };

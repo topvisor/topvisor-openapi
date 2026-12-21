@@ -12,6 +12,8 @@
                 "enum": [
                     "keywords_2/volumes/go",
                     "keywords_2/collect/go",
+                    "keywords_2/collect/hint/go",
+                    "keywords_2/collectAi/brand/go",
                     "positions_2/relevants/go",
                     "positions_2/geo_dependence/checker/go",
                     "audit_2/indexing/go"
@@ -19,6 +21,8 @@
                 "x-enum-varnames": [
                     "VolumeChecker",
                     "KeywordsCollect",
+                    "KeywordsCollectHint",
+                    "KeywordsCollectAi",
                     "RelevanceCheck",
                     "GeoDependenceCheck",
                     "Indexing"
@@ -26,8 +30,10 @@
                 "x-enum-descriptions": [
                     "Проверка частоты.",
                     "Сбор запросов.",
+                    "Сбор поисковых подсказок.",
+                    "Подбор промптов по бренду.",
                     "Проверка релевантных.",
-                    "Проверка геозависимости",
+                    "Проверка геозависимости.",
                     "Индексация."
                 ],
                 "title": "Название метода задачи."
