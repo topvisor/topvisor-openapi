@@ -8597,6 +8597,8 @@ components:
           nullable: true
         TOTAL():
           nullable: true
+        TOTAL_LIMITS():
+          nullable: true
         plus:
           nullable: true
         sum_group:

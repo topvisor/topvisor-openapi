@@ -15,6 +15,9 @@
                     "TOTAL()": {
                         "nullable": true
                     },
+                    "TOTAL_LIMITS()": {
+                        "nullable": true
+                    },
                     "plus": {
                         "nullable": true
                     },

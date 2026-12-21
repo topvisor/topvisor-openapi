@@ -10,6 +10,7 @@ export interface components {
         "Models.BalanceHistory": {
             "COUNT(*)"?: any;
             "TOTAL()"?: any;
+            "TOTAL_LIMITS()"?: any;
             plus?: any;
             sum_group?: any;
             user_id?: number | null;
