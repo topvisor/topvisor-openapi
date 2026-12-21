@@ -55,6 +55,10 @@ export interface components {
             /** @constant */
             readonly Export_relevant_to_project: "Export relevant to the project";
             /** @constant */
+            readonly Export_prompts_to_project: "Export prompts to the project";
+            /** @constant */
+            readonly If_these_prompts_already_added: "If these prompts already exist in the project";
+            /** @constant */
             readonly Set_target: "Set target";
             /** @constant */
             readonly Relevant: "Relevant";

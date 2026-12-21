@@ -102,6 +102,14 @@
                         "const": "Export relevant to the project",
                         "readOnly": true
                     },
+                    "Export_prompts_to_project": {
+                        "const": "Export prompts to the project",
+                        "readOnly": true
+                    },
+                    "If_these_prompts_already_added": {
+                        "const": "If these prompts already exist in the project",
+                        "readOnly": true
+                    },
                     "Set_target": {
                         "const": "Set target",
                         "readOnly": true
@@ -155,6 +163,8 @@
                     "Ignore_stop_words",
                     "Set_as_target_in_project",
                     "Export_relevant_to_project",
+                    "Export_prompts_to_project",
+                    "If_these_prompts_already_added",
                     "Set_target",
                     "Relevant",
                     "Do_not_change_already_set_targets",
