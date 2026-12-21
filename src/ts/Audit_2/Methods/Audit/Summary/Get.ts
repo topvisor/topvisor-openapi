@@ -10,8 +10,10 @@ export interface components {
         /** Получение сводки о выполненном аудите. */
         "Audit_2.Methods.Audit.Summary.Get": {
             /** Фильтр по состоянию сигнала (success, warning, error). */
-            filter_check_type?: unknown[];
+            filter_check_type?: string[];
             filter_check_state?: import('../../../Types/Audit/Summary/FilterCheckState.ts').components['schemas']['Audit_2.Types.Audit.Summary.FilterCheckState'] | null;
+            /** Показывать только проверки с меткой GEO. */
+            filter_only_geo?: boolean;
             /**
              * Определяет формат результата: коллекция, объект, значение.
              * @description Примеры:
@@ -70,7 +72,13 @@ export interface components {
          *      - `$res['pages']['indexing']['count_checks_success']` - количество пройденных проверок в категории Страницы / Индексация
          *      - `$res['all']['all']['count_checks_success']` - количество пройденных проверок во всех категориях
          */
-        "Audit_2.Methods.Audit.Summary.Get.Exec": import('../../../../Models/Audit/Checks.ts').components['schemas']['Models.Audit.Checks'][] | null;
+        "Audit_2.Methods.Audit.Summary.Get.Exec": ({
+            [key: string]: {
+                [key: string]: {
+                    [key: string]: unknown;
+                };
+            };
+        } | null) | null;
     };
     responses: never;
     parameters: never;

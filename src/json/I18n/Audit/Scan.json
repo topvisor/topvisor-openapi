@@ -230,6 +230,10 @@
                         "const": "With erors",
                         "readOnly": true
                     },
+                    "FilterSignalGEO": {
+                        "const": "With GEO audit issues",
+                        "readOnly": true
+                    },
                     "FilterSignalSignals": {
                         "const": "All problems",
                         "readOnly": true
@@ -374,6 +378,7 @@
                     "FilterSignalNone",
                     "FilterSignalWarnings",
                     "FilterSignalErrors",
+                    "FilterSignalGEO",
                     "FilterSignalSignals",
                     "DialogPagesWithTitleDbl",
                     "DialogPagesWithDescriptionDbl",

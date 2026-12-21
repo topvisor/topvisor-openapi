@@ -5209,7 +5209,7 @@ components:
         - Список объектов в виде массивов, где элементы массива - это свойства объекта, перечисленные с сохранением своего порядка.
         - Список значений одного свойства по каждому объекту.
         - Один объект
-        - Одно свойство одного объека.
+        - Одно свойство одного объекта.
         - Объекты с группировкой.
         - Значения свойства объектов с группировкой.
         - Объекты с группировкой с объединением дублей.
@@ -13330,10 +13330,15 @@ components:
         filter_check_type:
           title: Фильтр по состоянию сигнала (success, warning, error).
           type: array
+          items:
+            type: string
         filter_check_state:
           nullable: true
           allOf:
             - $ref: '#/components/schemas/Audit_2.Types.Audit.Summary.FilterCheckState'
+        filter_only_geo:
+          title: Показывать только проверки с меткой GEO.
+          type: boolean
         fetch_style:
           title: 'Определяет формат результата: коллекция, объект, значение.'
           description: |-
@@ -13399,9 +13404,14 @@ components:
          - `$res['pages']['indexing']['count_checks_success']` - количество пройденных проверок в категории Страницы / Индексация
          - `$res['all']['all']['count_checks_success']` - количество пройденных проверок во всех категориях
       nullable: true
-      type: array
-      items:
-        $ref: '#/components/schemas/Models.Audit.Checks'
+      anyOf:
+        - type: object
+          additionalProperties:
+            type: object
+            additionalProperties:
+              type: object
+              additionalProperties: {}
+        - type: 'null'
     Audit_2.Methods.Audit.SummaryPage.Get:
       type: object
       properties:

@@ -145,6 +145,8 @@ export interface components {
             /** @constant */
             readonly FilterSignalErrors: "With erors";
             /** @constant */
+            readonly FilterSignalGEO: "With GEO audit issues";
+            /** @constant */
             readonly FilterSignalSignals: "All problems";
             /** @constant */
             readonly DialogPagesWithTitleDbl: "Pages with duplicates Title";
