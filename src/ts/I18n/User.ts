@@ -435,6 +435,8 @@ export interface components {
             /** @constant */
             readonly Active_projects: "Active projects";
             /** @constant */
+            readonly Migration_task: "New task - Project import (from {{ service }})";
+            /** @constant */
             readonly Migration_request_accepted_notice: "<p>Your migration request has been received and will be processed shortly.<br>Estimated time of project\timport with ranking history is from 1 to 2 hours (weekdays).</p><p>We'll get back to you as soon as migration is completed.</p>";
             /** @constant */
             readonly These_limits_already_being_used_by_owner: "These limits are already being used by their owner";

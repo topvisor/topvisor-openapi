@@ -862,6 +862,10 @@
                         "const": "Active projects",
                         "readOnly": true
                     },
+                    "Migration_task": {
+                        "const": "New task - Project import (from {{ service }})",
+                        "readOnly": true
+                    },
                     "Migration_request_accepted_notice": {
                         "const": "<p>Your migration request has been received and will be processed shortly.<br>Estimated time of project\timport with ranking history is from 1 to 2 hours (weekdays).</p><p>We'll get back to you as soon as migration is completed.</p>",
                         "readOnly": true
@@ -1222,6 +1226,7 @@
                     "Migration",
                     "Selected_projects",
                     "Active_projects",
+                    "Migration_task",
                     "Migration_request_accepted_notice",
                     "These_limits_already_being_used_by_owner",
                     "Invalid_email_error",
