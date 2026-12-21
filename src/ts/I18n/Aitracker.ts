@@ -157,6 +157,18 @@ export interface components {
             /** @constant */
             readonly Answer_in_html: "HTML answer";
             /** @constant */
+            readonly Web_search: "Web search";
+            /** @constant */
+            readonly Web_search_enabled: "<b>Web search is enabled.</b><br><br>You can collect the URLs cited by&nbsp;AI, and you also have access to&nbsp;highly authoritative websites, popular competitors, and other reports within&nbsp;\"AI Citations\" and \"AI Competitors\" sections.";
+            /** @constant */
+            readonly Web_search_disabled?: "<b>Web search is disabled</b><br><br>When web search is disabled, AI model provides responses using only its internal memory. With&nbsp;web search enabled, it retrieves information from&nbsp;the internet and provides links to&nbsp;the sources.<br><br>Enable web search to view the URLs cited by&nbsp;the AI, identify authoritative websites and key competitors, and access additional reports in&nbsp;the \"AI Citations\" and \"AI Competitors\" sections. <b>Using web search increases the cost of&nbsp;checks.</b><br><br><a target=\"_blank\" href=\"https://topvisor.com/ru/support/ai-citations/\">More about&nbsp;AI citations →</a>";
+            /** @constant */
+            readonly Web_search_settings: "Configure web search";
+            /** @constant */
+            readonly Annotations_web_search_disabled: "There are no citations, as web search is disabled. Enable web search to view the URLs cited by&nbsp;the AI, as well as top authoritative sites, popular competitors, and other reports in&nbsp;\"AI Citations\" and \"AI Competitors\" sections.";
+            /** @constant */
+            readonly Annotations_not_provided: "Selected AI didn't provide citations in&nbsp;this response.";
+            /** @constant */
             readonly Delete_group_warning: "<b>Important!</b><br>If you delete a group, all prompts in the group will be deleted immediately.";
             /** @constant */
             readonly Visibility_description: "Visibility is a percentage of prompts your brand is being mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on AI Visibility →</a>";
