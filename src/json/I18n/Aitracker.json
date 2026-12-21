@@ -26,6 +26,10 @@
                         "const": "web search",
                         "readOnly": true
                     },
+                    "Web_search_hint": {
+                        "const": "Without web search, AI draws information from its own memory. With web search, it looks on the internet in real time and provides the sources upon which it bases its response. Enabling web search makes checks more costly, but generates reports «AI Sources» and «AI Competitors» displaying the URLs the AI cited in its response.<br><br>DeepSeek and Perplexity Sonar don't have a web search setting: it is unavailable in DeepSeek, while in Perplexity Sonar it is always enabled by default at no extra cost.<br><br><a href=\"/support/ai-citations/\" target=\"_blank\">More on AI Citations →</a>",
+                        "readOnly": true
+                    },
                     "Web_search_unsupported": {
                         "const": "Web search is unavailable for {{ $model }}",
                         "readOnly": true
@@ -320,6 +324,7 @@
                     "Russian",
                     "Ai_tracker_bank_info",
                     "web_search",
+                    "Web_search_hint",
                     "Web_search_unsupported",
                     "Model_Yandex_Alice",
                     "First_you_need_to_enter_the_brand_name",

@@ -17,6 +17,8 @@ export interface components {
             /** @constant */
             readonly web_search: "web search";
             /** @constant */
+            readonly Web_search_hint: "Without web search, AI draws information from its own memory. With web search, it looks on the internet in real time and provides the sources upon which it bases its response. Enabling web search makes checks more costly, but generates reports «AI Sources» and «AI Competitors» displaying the URLs the AI cited in its response.<br><br>DeepSeek and Perplexity Sonar don't have a web search setting: it is unavailable in DeepSeek, while in Perplexity Sonar it is always enabled by default at no extra cost.<br><br><a href=\"/support/ai-citations/\" target=\"_blank\">More on AI Citations →</a>";
+            /** @constant */
             readonly Web_search_unsupported: "Web search is unavailable for {{ $model }}";
             /** @constant */
             readonly Model_Yandex_Alice: "Yandex Alice";
