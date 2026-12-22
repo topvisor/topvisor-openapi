@@ -30,6 +30,12 @@ export interface components {
             readonly Advanced_options: "Advanced options";
             /** @constant */
             readonly For_export: "to export";
+            /** @constant */
+            readonly Add_column: "Add column";
+            /** @constant */
+            readonly Set_up_template: "Set up template";
+            /** @constant */
+            readonly Select_template: "Select template";
         };
     };
     responses: never;

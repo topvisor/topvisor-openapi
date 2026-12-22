@@ -53,6 +53,18 @@
                     "For_export": {
                         "const": "to export",
                         "readOnly": true
+                    },
+                    "Add_column": {
+                        "const": "Add column",
+                        "readOnly": true
+                    },
+                    "Set_up_template": {
+                        "const": "Set up template",
+                        "readOnly": true
+                    },
+                    "Select_template": {
+                        "const": "Select template",
+                        "readOnly": true
                     }
                 },
                 "required": [
@@ -66,7 +78,10 @@
                     "Delete_columns",
                     "No_columns_added",
                     "Advanced_options",
-                    "For_export"
+                    "For_export",
+                    "Add_column",
+                    "Set_up_template",
+                    "Select_template"
                 ]
             }
         }

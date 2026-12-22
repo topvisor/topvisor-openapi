@@ -46,12 +46,36 @@
                         "const": "You haven't selected keywords to import",
                         "readOnly": true
                     },
+                    "Show_all_keywords": {
+                        "const": "Show all keywords",
+                        "readOnly": true
+                    },
+                    "Show_all_groups": {
+                        "const": "Show all groups",
+                        "readOnly": true
+                    },
+                    "Filters": {
+                        "const": "Filters",
+                        "readOnly": true
+                    },
+                    "Filter_by_status": {
+                        "const": "Filter by status (on/off)",
+                        "readOnly": true
+                    },
+                    "Show_hide_subfolders": {
+                        "const": "Show/hide all subfolders",
+                        "readOnly": true
+                    },
                     "Add_phrase": {
                         "const": "Add keyword",
                         "readOnly": true
                     },
                     "Add_group": {
                         "const": "Add new group",
+                        "readOnly": true
+                    },
+                    "Add_folder": {
+                        "const": "Add folder",
                         "readOnly": true
                     },
                     "New_folder": {
@@ -1309,8 +1333,14 @@
                     "import_error_columns",
                     "import_error_columns2",
                     "import_error1",
+                    "Show_all_keywords",
+                    "Show_all_groups",
+                    "Filters",
+                    "Filter_by_status",
+                    "Show_hide_subfolders",
                     "Add_phrase",
                     "Add_group",
+                    "Add_folder",
                     "New_folder",
                     "New_group",
                     "Access_error",

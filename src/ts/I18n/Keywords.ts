@@ -27,9 +27,21 @@ export interface components {
             /** @constant */
             readonly import_error1: "You haven't selected keywords to import";
             /** @constant */
+            readonly Show_all_keywords: "Show all keywords";
+            /** @constant */
+            readonly Show_all_groups: "Show all groups";
+            /** @constant */
+            readonly Filters: "Filters";
+            /** @constant */
+            readonly Filter_by_status: "Filter by status (on/off)";
+            /** @constant */
+            readonly Show_hide_subfolders: "Show/hide all subfolders";
+            /** @constant */
             readonly Add_phrase: "Add keyword";
             /** @constant */
             readonly Add_group: "Add new group";
+            /** @constant */
+            readonly Add_folder: "Add folder";
             /** @constant */
             readonly New_folder: "New folder";
             /** @constant */
