@@ -15,7 +15,9 @@ export interface components {
             /** Фильтр по URL источника. */
             url?: string | null;
             /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены. */
-            fields_aggregating?: import('../../Types/Annotations/FieldsAggregating.ts').components['schemas']['AiTracker_2.Types.Annotations.FieldsAggregating'] | null;
+            aggregate_fields?: import('../../Types/Annotations/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Annotations.AggregateFields'] | null;
+            /** Добавить в результат даты, в которых были проверки (existsDates). */
+            show_exists_dates?: boolean;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */
@@ -101,8 +103,6 @@ export interface components {
             offset?: number;
         };
         "AiTracker_2.Methods.Annotations.Get.Exec": {
-            dates: string[];
-            countKeywords: number;
             annotations: {
                 domain: string;
                 summariesData?: {
@@ -113,6 +113,9 @@ export interface components {
                     };
                 };
             }[];
+            dates: string[];
+            countKeywords: number;
+            existsDates?: string[];
         };
     };
     responses: never;

@@ -6909,7 +6909,7 @@ components:
         - w
         - h
       title: Получение скриншота (платная функция).
-    AiTracker_2.Types.Annotations.FieldAggregating:
+    AiTracker_2.Types.Annotations.AggregateField:
       type: string
       enum:
         - countUrls
@@ -6924,10 +6924,10 @@ components:
         - null
         - null
       title: Поле агрегации статистики по источникам.
-    AiTracker_2.Types.Annotations.FieldsAggregating:
+    AiTracker_2.Types.Annotations.AggregateFields:
       type: array
       items:
-        $ref: '#/components/schemas/AiTracker_2.Types.Annotations.FieldAggregating'
+        $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateField'
       title: Поля агрегации статистики по источникам.
     Reports_2.Types.OnlyExistsByDateType:
       type: integer
@@ -6998,11 +6998,14 @@ components:
           title: Фильтр по URL источника.
           nullable: true
           type: string
-        fields_aggregating:
+        aggregate_fields:
           title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.
           nullable: true
           allOf:
-            - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.FieldsAggregating'
+            - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateFields'
+        show_exists_dates:
+          title: Добавить в результат даты, в которых были проверки (existsDates).
+          type: boolean
         group_folder_id_depth:
           title: При фильтрации по ID папок также искать в подпапках.
           type: boolean
@@ -7103,12 +7106,6 @@ components:
     AiTracker_2.Methods.Annotations.Get.Exec:
       type: object
       properties:
-        dates:
-          type: array
-          items:
-            type: string
-        countKeywords:
-          type: integer
         annotations:
           type: array
           items:
@@ -7129,10 +7126,20 @@ components:
                       type: number
             required:
               - domain
+        dates:
+          type: array
+          items:
+            type: string
+        countKeywords:
+          type: integer
+        existsDates:
+          type: array
+          items:
+            type: string
       required:
+        - annotations
         - dates
         - countKeywords
-        - annotations
     Models.KeywordsAi.Keywords:
       properties:
         COUNT(*):

@@ -1,0 +1,31 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/AiTracker_2.Types.Annotations.AggregateField",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "AiTracker_2.Types.Annotations.AggregateField": {
+                "type": "string",
+                "enum": [
+                    "countUrls",
+                    "countKeywords",
+                    "visibility"
+                ],
+                "x-enum-varnames": [
+                    "CountUrls",
+                    "CountKeywords",
+                    "Visibility"
+                ],
+                "x-enum-descriptions": [
+                    null,
+                    null,
+                    null
+                ],
+                "title": "Поле агрегации статистики по источникам."
+            }
+        }
+    }
+}
