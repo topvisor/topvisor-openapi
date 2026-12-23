@@ -22,7 +22,8 @@ export interface components {
             region_alt?: unknown;
             /**
              * Глубина региона.
-             * @description - 1-3 для Яндекса (ПК)
+             * @description - 1-3 для Яндекса XML (ПК)
+             *     - 1-5 для Яндекса SERP
              *     - 1-10 для Google
              *     - 1-3 для GooglePlay
              */

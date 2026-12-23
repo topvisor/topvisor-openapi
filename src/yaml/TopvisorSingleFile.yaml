@@ -15894,7 +15894,8 @@ components:
         region_depth:
           title: Глубина региона.
           description: |-
-            - 1-3 для Яндекса (ПК)
+            - 1-3 для Яндекса XML (ПК)
+            - 1-5 для Яндекса SERP
             - 1-10 для Google
             - 1-3 для GooglePlay
           default: 1
@@ -15960,7 +15961,8 @@ components:
         region_depth:
           title: Глубина региона.
           description: |-
-            - 1-3 для Яндекса (ПК)
+            - 1-3 для Яндекса XML (ПК)
+            - 1-5 для Яндекса SERP
             - 1-10 для Google
             - 1-3 для GooglePlay
           nullable: true
