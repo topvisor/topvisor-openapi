@@ -191,6 +191,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
+    /** Получение плоского списка аннотаций из ответов ИИ-Трекера. */
+    "/get/aiTracker_2/annotations/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GetAiTracker2Annotations"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
     /** Удаление проверки ИИ-Трекера. */
     "/del/aiTracker_2/history/": {
         parameters: {
@@ -3282,6 +3299,32 @@ export interface operations {
                 };
                 content: {
                     "application/octet-stream": string;
+                };
+            };
+        };
+    };
+    GetAiTracker2Annotations: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./AiTracker_2/Methods/Annotations/Get.ts').components['schemas']['AiTracker_2.Methods.Annotations.Get'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./AiTracker_2/Methods/Annotations/Get.ts').components['schemas']['AiTracker_2.Methods.Annotations.Get.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess'] & import('./Pagination.ts').components['schemas']['Pagination']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                    model: import('./Models/KeywordsAi/Keywords.ts').components['schemas']['Models.KeywordsAi.Keywords'];
                 };
             };
         };

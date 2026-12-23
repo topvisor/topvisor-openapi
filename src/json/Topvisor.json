@@ -606,6 +606,67 @@
                 }
             }
         },
+        "/get/aiTracker_2/annotations/": {
+            "post": {
+                "operationId": "GetAiTracker2Annotations",
+                "tags": [
+                    "AiTracker_2"
+                ],
+                "summary": "Получение плоского списка аннотаций из ответов ИИ-Трекера.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "AiTracker_2/Methods/Annotations/Get.json#/components/schemas/AiTracker_2.Methods.Annotations.Get"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "AiTracker_2/Methods/Annotations/Get.json#/components/schemas/AiTracker_2.Methods.Annotations.Get.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                },
+                                                {
+                                                    "$ref": "Pagination.json#/components/schemas/Pagination"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            },
+                            "model": {
+                                "schema": {
+                                    "$ref": "Models/KeywordsAi/Keywords.json#/components/schemas/Models.KeywordsAi.Keywords"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
         "/del/aiTracker_2/history/": {
             "post": {
                 "operationId": "DelAiTracker2History",

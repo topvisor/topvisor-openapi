@@ -439,6 +439,38 @@ paths:
               schema:
                 type: string
                 format: binary
+  /get/aiTracker_2/annotations/:
+    post:
+      operationId: GetAiTracker2Annotations
+      tags:
+        - AiTracker_2
+      summary: Получение плоского списка аннотаций из ответов ИИ-Трекера.
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AiTracker_2.Methods.Annotations.Get'
+        required: true
+      responses:
+        '200':
+          description: ''
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - allOf:
+                      - type: object
+                        properties:
+                          result:
+                            $ref: '#/components/schemas/AiTracker_2.Methods.Annotations.Get.Exec'
+                        required:
+                          - result
+                      - $ref: '#/components/schemas/ResponseSuccess'
+                      - $ref: '#/components/schemas/Pagination'
+                  - $ref: '#/components/schemas/ResponseError'
+            model:
+              schema:
+                $ref: '#/components/schemas/Models.KeywordsAi.Keywords'
   /del/aiTracker_2/history/:
     post:
       operationId: DelAiTracker2History
@@ -6843,10 +6875,262 @@ components:
         - w
         - h
       title: Получение скриншота (платная функция).
+    Reports_2.Types.OnlyExistsByDateType:
+      type: integer
+      enum:
+        - 0
+        - 1
+        - 2
+      x-enum-varnames:
+        - All
+        - OnlyExistsInFirstDate
+        - OnlyAddedAtPeriod
+      x-enum-descriptions:
+        - Без фильтра.
+        - Только запросы, присутствующие в первой проверке указанного периода или в конкретной проверке.
+        - Только добавленные запросы за период или начиная с конкретной даты.
+      title: 'Значение для фильтра: Отображать только запросы, присутствующие в первой проверке указанного периода или в указанной проверке.'
     TV.API.Types.Date:
       type: string
       title: Дата.
       example: '2000-01-01'
+    TV.API.Types.DateArray:
+      type: array
+      items:
+        $ref: '#/components/schemas/TV.API.Types.Date'
+      title: 'Тип массива: Date[].'
+    Reports_2.Types.TypeRange:
+      type: integer
+      enum:
+        - 0
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 100
+      x-enum-varnames:
+        - FullRange
+        - YandexUpdates
+        - Range
+        - TwoChecks
+        - OneCheck
+        - LastCheckOfMonth
+        - Accumulated
+        - TwoLastChecks
+        - ListDates
+      x-enum-descriptions:
+        - Весь период без ограничений.
+        - Период с выполненными проверками (Только апдейты Яндекс).
+        - Период с выполненными проверками.
+        - Две проверки.
+        - Одна проверка.
+        - Последняя проверка месяца.
+        - Даты через равные промежутки.
+        - Две последние даты проверок.
+        - Произвольный список дат.
+      title: Тип диапазона дат.
+    AiTracker_2.Methods.Annotations.Get:
+      type: object
+      properties:
+        model_key: {}
+        group_folder_id_depth:
+          title: При фильтрации по ID папок также искать в подпапках.
+          type: boolean
+        show_trash:
+          title: Показывать удаленные запросы.
+          type: boolean
+        only_exists_first_date:
+          allOf:
+            - $ref: '#/components/schemas/Reports_2.Types.OnlyExistsByDateType'
+        only_exists_by_date:
+          title: Переопределить дату, которую надо использовать для фильтра `$only_exists_first_date`.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.Date'
+        project_id:
+          title: ID проекта.
+          type: integer
+        dates:
+          title: Произвольные даты без использования диапазона.
+          description: Необходимо указать либо `date1`, `date2`, `type_range`, либо `dates` (вместе указывать нельзя)
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.DateArray'
+        type_range:
+          title: Тип диапазона дат.
+          default: 2
+          allOf:
+            - $ref: '#/components/schemas/Reports_2.Types.TypeRange'
+        date1:
+          title: Дата начала диапазона.
+          description: Используется вместе с date2 для задания диапазона дат.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.Date'
+        date2:
+          title: Дата окончания диапазона.
+          description: Используется вместе с date1 для задания диапазона дат.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.Date'
+        count_dates:
+          title: Количество дат в диапазоне.
+          description: |-
+            Максимальное значение ограничивается константой MAX_DATES конкретного модуля.
+
+            Работает совместно с `type_range`.
+          default: 31
+          type: integer
+        period_days:
+          title: Период в днях.
+          description: |-
+            Используется для алгоритма получения дат через равные промежутки (`type_range` = 6)
+
+            Не более 31.
+          default: 7
+          type: integer
+        fields:
+          title: Список полей объекта, которые надо вернуть в результате.
+          description: |-
+            Если запрос поддерживает параметр `fetch_style`, формат ответа может быть разным, `fields` будет влиять на содержание данных в этом ответе
+
+            Использует поля модели
+          type: array
+        orders:
+          title: Список полей объекта, по которым необходимо выполнить сортировку.
+          description: |-
+            Поля могут быть строками или объектом: {name: string, direction: 'ASC' | 'DESC', orderValues: array, operator: string, values: array}
+
+            Использует поля модели
+          type: array
+        filters:
+          title: Список фильтров по полям объекта.
+          description: |-
+            {name: string, operator: Selector\Types\Operator, values: array}
+
+            Использует поля модели
+
+            Поля обязательное, если $id не указан
+          type: array
+        id:
+          title: Id объекта, для фильтрации объектов по id.
+          description: Только для моделей с полем id
+          nullable: true
+          type: integer
+        limit:
+          title: Количество объектов, которые необходимо получить в результате.
+          description: Используется в паре с offset
+          nullable: true
+          type: integer
+        offset:
+          title: Число объектов, которое необходимо пропустить при получении результата.
+          description: Используется в паре с limit
+          type: integer
+      required:
+        - model_key
+        - project_id
+      title: Получение плоского списка аннотаций из ответов ИИ-Трекера.
+    Models.KeywordsAi.Keywords:
+      properties:
+        COUNT(*):
+          nullable: true
+        LENGTH(name):
+          nullable: true
+        tagsNames():
+          nullable: true
+        id: {}
+        phrase_id:
+          nullable: true
+        project_id:
+          nullable: true
+        group_id:
+          nullable: true
+        tags:
+          nullable: true
+        ord:
+          nullable: true
+        name:
+          nullable: true
+        group_name:
+          nullable: true
+        group_on:
+          nullable: true
+        group_ord:
+          nullable: true
+        group_folder_id:
+          nullable: true
+        group_folder_path:
+          nullable: true
+        group_folder_ord:
+          nullable: true
+        response:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+        brand_names:
+          nullable: true
+        mentioned:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+              - project_id
+        position:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+              - project_id
+        position_max:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+              - project_id
+        sentiment:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+              - project_id
+        web_search:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+              - project_id
+        metadata:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+        annotations:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+        response_marked:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+    AiTracker_2.Methods.Annotations.Get.Exec:
+      type: array
+      items:
+        $ref: '#/components/schemas/Models.KeywordsAi.Keywords'
     AiTracker_2.Methods.History.Del:
       type: object
       properties:
@@ -6927,59 +7211,6 @@ components:
         type: integer
       title: 'Тип массива: int.'
       description: 'Принимает: Любые целые числа и числа в строках'
-    Reports_2.Types.OnlyExistsByDateType:
-      type: integer
-      enum:
-        - 0
-        - 1
-        - 2
-      x-enum-varnames:
-        - All
-        - OnlyExistsInFirstDate
-        - OnlyAddedAtPeriod
-      x-enum-descriptions:
-        - Без фильтра.
-        - Только запросы, присутствующие в первой проверке указанного периода или в конкретной проверке.
-        - Только добавленные запросы за период или начиная с конкретной даты.
-      title: 'Значение для фильтра: Отображать только запросы, присутствующие в первой проверке указанного периода или в указанной проверке.'
-    TV.API.Types.DateArray:
-      type: array
-      items:
-        $ref: '#/components/schemas/TV.API.Types.Date'
-      title: 'Тип массива: Date[].'
-    Reports_2.Types.TypeRange:
-      type: integer
-      enum:
-        - 0
-        - 1
-        - 2
-        - 3
-        - 4
-        - 5
-        - 6
-        - 7
-        - 100
-      x-enum-varnames:
-        - FullRange
-        - YandexUpdates
-        - Range
-        - TwoChecks
-        - OneCheck
-        - LastCheckOfMonth
-        - Accumulated
-        - TwoLastChecks
-        - ListDates
-      x-enum-descriptions:
-        - Весь период без ограничений.
-        - Период с выполненными проверками (Только апдейты Яндекс).
-        - Период с выполненными проверками.
-        - Две проверки.
-        - Одна проверка.
-        - Последняя проверка месяца.
-        - Даты через равные промежутки.
-        - Две последние даты проверок.
-        - Произвольный список дат.
-      title: Тип диапазона дат.
     AiTracker_2.Methods.History.Get:
       type: object
       properties:
@@ -7339,100 +7570,6 @@ components:
     AiTracker_2.Methods.History.Get.Exec:
       allOf:
         - $ref: '#/components/schemas/AiTracker_2.Objects.History.Result.Result'
-    Models.KeywordsAi.Keywords:
-      properties:
-        COUNT(*):
-          nullable: true
-        LENGTH(name):
-          nullable: true
-        tagsNames():
-          nullable: true
-        id: {}
-        phrase_id:
-          nullable: true
-        project_id:
-          nullable: true
-        group_id:
-          nullable: true
-        tags:
-          nullable: true
-        ord:
-          nullable: true
-        name:
-          nullable: true
-        group_name:
-          nullable: true
-        group_on:
-          nullable: true
-        group_ord:
-          nullable: true
-        group_folder_id:
-          nullable: true
-        group_folder_path:
-          nullable: true
-        group_folder_ord:
-          nullable: true
-        response:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-        brand_names:
-          nullable: true
-        mentioned:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-              - project_id
-        position:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-              - project_id
-        position_max:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-              - project_id
-        sentiment:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-              - project_id
-        web_search:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-              - project_id
-        metadata:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-        annotations:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
-        response_marked:
-          nullable: true
-          example:
-            need set qualifiers:
-              - date
-              - model_key
     AiTracker_2.Types.Settings.ModelSettings:
       type: object
       properties:
