@@ -11,6 +11,16 @@
                 "type": "object",
                 "properties": {
                     "model_key": {},
+                    "domain": {
+                        "title": "Фильтр по домену источника.",
+                        "nullable": true,
+                        "type": "string"
+                    },
+                    "url": {
+                        "title": "Фильтр по URL источника.",
+                        "nullable": true,
+                        "type": "string"
+                    },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",
                         "type": "boolean"
@@ -127,14 +137,63 @@
                     "model_key",
                     "project_id"
                 ],
-                "title": "Получение плоского списка аннотаций из ответов ИИ-Трекера.",
-                "description": "TODO: Это пример. Нужно группировать аннотации и выводить сводку."
+                "title": "Получение статистики по доменам-источникам ответов ИИ-Трекера."
             },
             "AiTracker_2.Methods.Annotations.Get.Exec": {
-                "type": "array",
-                "items": {
-                    "$ref": "../../../Models/KeywordsAi/Keywords.json#/components/schemas/Models.KeywordsAi.Keywords"
-                }
+                "type": "object",
+                "properties": {
+                    "dates": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "countKeywords": {
+                        "type": "integer"
+                    },
+                    "annotations": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "domain": {
+                                    "type": "string"
+                                },
+                                "summariesData": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                        "type": "object",
+                                        "properties": {
+                                            "countUrls": {
+                                                "type": "integer"
+                                            },
+                                            "countKeywords": {
+                                                "type": "integer"
+                                            },
+                                            "visibility": {
+                                                "type": "number"
+                                            }
+                                        },
+                                        "required": [
+                                            "countUrls",
+                                            "countKeywords",
+                                            "visibility"
+                                        ]
+                                    }
+                                }
+                            },
+                            "required": [
+                                "domain",
+                                "summariesData"
+                            ]
+                        }
+                    }
+                },
+                "required": [
+                    "dates",
+                    "countKeywords",
+                    "annotations"
+                ]
             }
         }
     }

@@ -7,12 +7,13 @@ export type paths = Record<string, never>;
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        /**
-         * Получение плоского списка аннотаций из ответов ИИ-Трекера.
-         * @description TODO: Это пример. Нужно группировать аннотации и выводить сводку.
-         */
+        /** Получение статистики по доменам-источникам ответов ИИ-Трекера. */
         "AiTracker_2.Methods.Annotations.Get": {
             model_key: unknown;
+            /** Фильтр по домену источника. */
+            domain?: string | null;
+            /** Фильтр по URL источника. */
+            url?: string | null;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */
@@ -97,7 +98,20 @@ export interface components {
              */
             offset?: number;
         };
-        "AiTracker_2.Methods.Annotations.Get.Exec": import('../../../Models/KeywordsAi/Keywords.ts').components['schemas']['Models.KeywordsAi.Keywords'][];
+        "AiTracker_2.Methods.Annotations.Get.Exec": {
+            dates: string[];
+            countKeywords: number;
+            annotations: {
+                domain: string;
+                summariesData: {
+                    [key: string]: {
+                        countUrls: number;
+                        countKeywords: number;
+                        visibility: number;
+                    };
+                };
+            }[];
+        };
     };
     responses: never;
     parameters: never;
