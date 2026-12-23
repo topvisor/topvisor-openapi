@@ -613,6 +613,7 @@
                     "AiTracker_2"
                 ],
                 "summary": "Получение плоского списка аннотаций из ответов ИИ-Трекера.",
+                "description": "TODO: Это пример. Нужно группировать аннотации и выводить сводку.",
                 "requestBody": {
                     "content": {
                         "application/json": {
@@ -637,6 +638,68 @@
                                                     "properties": {
                                                         "result": {
                                                             "$ref": "AiTracker_2/Methods/Annotations/Get.json#/components/schemas/AiTracker_2.Methods.Annotations.Get.Exec"
+                                                        }
+                                                    },
+                                                    "required": [
+                                                        "result"
+                                                    ]
+                                                },
+                                                {
+                                                    "$ref": "ResponseSuccess.json#/components/schemas/ResponseSuccess"
+                                                },
+                                                {
+                                                    "$ref": "Pagination.json#/components/schemas/Pagination"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "$ref": "ResponseError.json#/components/schemas/ResponseError"
+                                        }
+                                    ]
+                                }
+                            },
+                            "model": {
+                                "schema": {
+                                    "$ref": "Models/KeywordsAi/Keywords.json#/components/schemas/Models.KeywordsAi.Keywords"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "/get/aiTracker_2/competitors/": {
+            "post": {
+                "operationId": "GetAiTracker2Competitors",
+                "tags": [
+                    "AiTracker_2"
+                ],
+                "summary": "Получение плоского списка брендов из ответов ИИ-Трекера.",
+                "description": "TODO: Это пример. Нужно группировать бренды и выводить сводку.",
+                "requestBody": {
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "$ref": "AiTracker_2/Methods/Competitors/Get.json#/components/schemas/AiTracker_2.Methods.Competitors.Get"
+                            }
+                        }
+                    },
+                    "required": true
+                },
+                "responses": {
+                    "200": {
+                        "description": "",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "oneOf": [
+                                        {
+                                            "allOf": [
+                                                {
+                                                    "type": "object",
+                                                    "properties": {
+                                                        "result": {
+                                                            "$ref": "AiTracker_2/Methods/Competitors/Get.json#/components/schemas/AiTracker_2.Methods.Competitors.Get.Exec"
                                                         }
                                                     },
                                                     "required": [

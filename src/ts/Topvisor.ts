@@ -191,7 +191,10 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
-    /** Получение плоского списка аннотаций из ответов ИИ-Трекера. */
+    /**
+     * Получение плоского списка аннотаций из ответов ИИ-Трекера.
+     * @description TODO: Это пример. Нужно группировать аннотации и выводить сводку.
+     */
     "/get/aiTracker_2/annotations/": {
         parameters: {
             query?: never;
@@ -202,6 +205,26 @@ export interface paths {
         get?: never;
         put?: never;
         post: operations["GetAiTracker2Annotations"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };  
+    /**
+     * Получение плоского списка брендов из ответов ИИ-Трекера.
+     * @description TODO: Это пример. Нужно группировать бренды и выводить сводку.
+     */
+    "/get/aiTracker_2/competitors/": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        post: operations["GetAiTracker2Competitors"];
         delete?: never;
         options?: never;
         head?: never;
@@ -3323,6 +3346,32 @@ export interface operations {
                 content: {
                     "application/json": ({
                         result: import('./AiTracker_2/Methods/Annotations/Get.ts').components['schemas']['AiTracker_2.Methods.Annotations.Get.Exec'];
+                    } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess'] & import('./Pagination.ts').components['schemas']['Pagination']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
+                    model: import('./Models/KeywordsAi/Keywords.ts').components['schemas']['Models.KeywordsAi.Keywords'];
+                };
+            };
+        };
+    };
+    GetAiTracker2Competitors: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": import('./AiTracker_2/Methods/Competitors/Get.ts').components['schemas']['AiTracker_2.Methods.Competitors.Get'];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": ({
+                        result: import('./AiTracker_2/Methods/Competitors/Get.ts').components['schemas']['AiTracker_2.Methods.Competitors.Get.Exec'];
                     } & import('./ResponseSuccess.ts').components['schemas']['ResponseSuccess'] & import('./Pagination.ts').components['schemas']['Pagination']) | import('./ResponseError.ts').components['schemas']['ResponseError'];
                     model: import('./Models/KeywordsAi/Keywords.ts').components['schemas']['Models.KeywordsAi.Keywords'];
                 };

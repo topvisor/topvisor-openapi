@@ -7,7 +7,10 @@ export type paths = Record<string, never>;
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        /** Получение плоского списка аннотаций из ответов ИИ-Трекера. */
+        /**
+         * Получение плоского списка аннотаций из ответов ИИ-Трекера.
+         * @description TODO: Это пример. Нужно группировать аннотации и выводить сводку.
+         */
         "AiTracker_2.Methods.Annotations.Get": {
             model_key: unknown;
             /** При фильтрации по ID папок также искать в подпапках. */
