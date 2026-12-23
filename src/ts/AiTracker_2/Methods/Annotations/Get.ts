@@ -7,13 +7,15 @@ export type paths = Record<string, never>;
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        /** Получение статистики по доменам-источникам ответов ИИ-Трекера. */
+        /** Получение статистики по источникам ответов ИИ-Трекера. */
         "AiTracker_2.Methods.Annotations.Get": {
             model_key: unknown;
             /** Фильтр по домену источника. */
             domain?: string | null;
             /** Фильтр по URL источника. */
             url?: string | null;
+            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены. */
+            fields_aggregating?: import('../../Types/Annotations/FieldsAggregating.ts').components['schemas']['AiTracker_2.Types.Annotations.FieldsAggregating'] | null;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */
@@ -103,11 +105,11 @@ export interface components {
             countKeywords: number;
             annotations: {
                 domain: string;
-                summariesData: {
+                summariesData?: {
                     [key: string]: {
-                        countUrls: number;
-                        countKeywords: number;
-                        visibility: number;
+                        countUrls?: number;
+                        countKeywords?: number;
+                        visibility?: number;
                     };
                 };
             }[];

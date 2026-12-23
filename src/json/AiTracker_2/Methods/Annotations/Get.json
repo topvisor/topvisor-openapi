@@ -21,6 +21,15 @@
                         "nullable": true,
                         "type": "string"
                     },
+                    "fields_aggregating": {
+                        "title": "Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.",
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../AiTracker_2/Types/Annotations/FieldsAggregating.json#/components/schemas/AiTracker_2.Types.Annotations.FieldsAggregating"
+                            }
+                        ]
+                    },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",
                         "type": "boolean"
@@ -137,7 +146,7 @@
                     "model_key",
                     "project_id"
                 ],
-                "title": "Получение статистики по доменам-источникам ответов ИИ-Трекера."
+                "title": "Получение статистики по источникам ответов ИИ-Трекера."
             },
             "AiTracker_2.Methods.Annotations.Get.Exec": {
                 "type": "object",
@@ -173,18 +182,12 @@
                                             "visibility": {
                                                 "type": "number"
                                             }
-                                        },
-                                        "required": [
-                                            "countUrls",
-                                            "countKeywords",
-                                            "visibility"
-                                        ]
+                                        }
                                     }
                                 }
                             },
                             "required": [
-                                "domain",
-                                "summariesData"
+                                "domain"
                             ]
                         }
                     }

@@ -444,7 +444,7 @@ paths:
       operationId: GetAiTracker2Annotations
       tags:
         - AiTracker_2
-      summary: Получение статистики по доменам-источникам ответов ИИ-Трекера.
+      summary: Получение статистики по источникам ответов ИИ-Трекера.
       description: 'TODO: Это пример. Нужно группировать аннотации и выводить сводку.'
       requestBody:
         content:
@@ -6909,6 +6909,26 @@ components:
         - w
         - h
       title: Получение скриншота (платная функция).
+    AiTracker_2.Types.Annotations.FieldAggregating:
+      type: string
+      enum:
+        - countUrls
+        - countKeywords
+        - visibility
+      x-enum-varnames:
+        - CountUrls
+        - CountKeywords
+        - Visibility
+      x-enum-descriptions:
+        - null
+        - null
+        - null
+      title: Поле агрегации статистики по источникам.
+    AiTracker_2.Types.Annotations.FieldsAggregating:
+      type: array
+      items:
+        $ref: '#/components/schemas/AiTracker_2.Types.Annotations.FieldAggregating'
+      title: Поля агрегации статистики по источникам.
     Reports_2.Types.OnlyExistsByDateType:
       type: integer
       enum:
@@ -6978,6 +6998,11 @@ components:
           title: Фильтр по URL источника.
           nullable: true
           type: string
+        fields_aggregating:
+          title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.FieldsAggregating'
         group_folder_id_depth:
           title: При фильтрации по ID папок также искать в подпапках.
           type: boolean
@@ -7074,7 +7099,7 @@ components:
       required:
         - model_key
         - project_id
-      title: Получение статистики по доменам-источникам ответов ИИ-Трекера.
+      title: Получение статистики по источникам ответов ИИ-Трекера.
     AiTracker_2.Methods.Annotations.Get.Exec:
       type: object
       properties:
@@ -7102,13 +7127,8 @@ components:
                       type: integer
                     visibility:
                       type: number
-                  required:
-                    - countUrls
-                    - countKeywords
-                    - visibility
             required:
               - domain
-              - summariesData
       required:
         - dates
         - countKeywords
