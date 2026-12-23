@@ -191,10 +191,7 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
-    /**
-     * Получение плоского списка аннотаций из ответов ИИ-Трекера.
-     * @description TODO: Это пример. Нужно группировать аннотации и выводить сводку.
-     */
+    /** Получение статистики по источникам ответов ИИ-Трекера. */
     "/get/aiTracker_2/annotations/": {
         parameters: {
             query?: never;
