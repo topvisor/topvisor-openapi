@@ -11,15 +11,9 @@
                 "type": "object",
                 "properties": {
                     "model_key": {},
-                    "domain": {
-                        "title": "Фильтр по домену источника.",
-                        "nullable": true,
-                        "type": "string"
-                    },
-                    "url": {
-                        "title": "Фильтр по URL источника.",
-                        "nullable": true,
-                        "type": "string"
+                    "show_exists_dates": {
+                        "title": "Добавить в результат даты, в которых были проверки (existsDates).",
+                        "type": "boolean"
                     },
                     "aggregate_fields": {
                         "title": "Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.",
@@ -30,9 +24,15 @@
                             }
                         ]
                     },
-                    "show_exists_dates": {
-                        "title": "Добавить в результат даты, в которых были проверки (existsDates).",
-                        "type": "boolean"
+                    "domain": {
+                        "title": "Фильтр по домену источника.",
+                        "nullable": true,
+                        "type": "string"
+                    },
+                    "url": {
+                        "title": "Фильтр по URL источника.",
+                        "nullable": true,
+                        "type": "string"
                     },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",

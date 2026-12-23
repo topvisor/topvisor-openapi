@@ -12,6 +12,8 @@ export interface components {
          * @description Метод базируется на объекте keywords (доступны только фильтры)
          */
         "Snapshots_2.Methods.Competitors.Get": {
+            /** Добавить в результат даты, в которых были проверки (existsDates). */
+            show_exists_dates?: boolean;
             /** Добавить в результат данные по топам. */
             show_tops?: boolean;
             /** Добавить в результат среднюю позицию. */
@@ -24,8 +26,6 @@ export interface components {
             show_urls?: boolean;
             /** Фильтр по доменам. */
             domains?: unknown[] | null;
-            /** Добавить в результат даты, в которых были проверки (existsDates). */
-            show_exists_dates?: boolean;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */

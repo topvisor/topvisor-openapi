@@ -10,14 +10,14 @@ export interface components {
         /** Получение статистики по источникам ответов ИИ-Трекера. */
         "AiTracker_2.Methods.Annotations.Get": {
             model_key: unknown;
+            /** Добавить в результат даты, в которых были проверки (existsDates). */
+            show_exists_dates?: boolean;
+            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены. */
+            aggregate_fields?: import('../../Types/Annotations/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Annotations.AggregateFields'] | null;
             /** Фильтр по домену источника. */
             domain?: string | null;
             /** Фильтр по URL источника. */
             url?: string | null;
-            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены. */
-            aggregate_fields?: import('../../Types/Annotations/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Annotations.AggregateFields'] | null;
-            /** Добавить в результат даты, в которых были проверки (existsDates). */
-            show_exists_dates?: boolean;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */

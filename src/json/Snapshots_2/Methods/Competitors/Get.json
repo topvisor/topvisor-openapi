@@ -10,6 +10,10 @@
             "Snapshots_2.Methods.Competitors.Get": {
                 "type": "object",
                 "properties": {
+                    "show_exists_dates": {
+                        "title": "Добавить в результат даты, в которых были проверки (existsDates).",
+                        "type": "boolean"
+                    },
                     "show_tops": {
                         "title": "Добавить в результат данные по топам.",
                         "type": "boolean"
@@ -34,10 +38,6 @@
                         "title": "Фильтр по доменам.",
                         "nullable": true,
                         "type": "array"
-                    },
-                    "show_exists_dates": {
-                        "title": "Добавить в результат даты, в которых были проверки (existsDates).",
-                        "type": "boolean"
                     },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",
