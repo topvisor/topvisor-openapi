@@ -6919,9 +6919,9 @@ components:
         - CountKeywords
         - Visibility
       x-enum-descriptions:
-        - null
-        - null
-        - null
+        - Количество уникальных URL источников в ответах ИИ.
+        - Количество промптов, в ответах ИИ на которые найден источник.
+        - Видимость источника в ответах ИИ, %.
       title: Поле агрегации статистики по источникам.
     AiTracker_2.Types.Annotations.AggregateFields:
       type: array
