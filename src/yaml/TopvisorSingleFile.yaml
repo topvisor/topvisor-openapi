@@ -7253,7 +7253,7 @@ components:
         - visibility
         - sov
         - count_mentioned
-        - annotations_count_mentioned
+        - annotations_visibility
         - sentiment_negative
         - sentiment_positive
         - sentiment_neutral
@@ -7262,7 +7262,7 @@ components:
         - Visibility
         - Sov
         - CountMentioned
-        - AnnotationsCountMentioned
+        - AnnotationsVisibility
         - SentimentNegative
         - SentimentPositive
         - SentimentNeutral

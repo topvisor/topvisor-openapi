@@ -11,7 +11,7 @@ export interface components {
          * Поле агрегации статистики по конкурентам.
          * @enum {string}
          */
-        "AiTracker_2.Types.Competitors.AggregateField": "count_keywords" | "visibility" | "sov" | "count_mentioned" | "annotations_count_mentioned" | "sentiment_negative" | "sentiment_positive" | "sentiment_neutral";
+        "AiTracker_2.Types.Competitors.AggregateField": "count_keywords" | "visibility" | "sov" | "count_mentioned" | "annotations_visibility" | "sentiment_negative" | "sentiment_positive" | "sentiment_neutral";
     };
     responses: never;
     parameters: never;
