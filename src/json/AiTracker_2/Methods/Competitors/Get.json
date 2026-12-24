@@ -10,7 +10,20 @@
             "AiTracker_2.Methods.Competitors.Get": {
                 "type": "object",
                 "properties": {
+                    "aggregate_fields": {
+                        "title": "Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только бренды и их домены.",
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../AiTracker_2/Types/Competitors/AggregateFields.json#/components/schemas/AiTracker_2.Types.Competitors.AggregateFields"
+                            }
+                        ]
+                    },
                     "model_key": {},
+                    "show_exists_dates": {
+                        "title": "Добавить в результат даты, в которых были проверки (existsDates).",
+                        "type": "boolean"
+                    },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",
                         "type": "boolean"
@@ -127,14 +140,76 @@
                     "model_key",
                     "project_id"
                 ],
-                "title": "Получение плоского списка брендов из ответов ИИ-Трекера.",
-                "description": "TODO: Это пример. Нужно группировать бренды и выводить сводку."
+                "title": "Получение сводки по конкурентам из ответов ИИ-Трекера."
             },
             "AiTracker_2.Methods.Competitors.Get.Exec": {
-                "type": "array",
-                "items": {
-                    "$ref": "../../../Models/KeywordsAi/Keywords.json#/components/schemas/Models.KeywordsAi.Keywords"
-                }
+                "type": "object",
+                "properties": {
+                    "dates": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    },
+                    "count_keywords": {
+                        "type": "integer"
+                    },
+                    "competitors": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "brand_name": {
+                                    "type": "string"
+                                },
+                                "brand_names": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                },
+                                "domains": {
+                                    "type": "array",
+                                    "items": {
+                                        "type": "string"
+                                    }
+                                },
+                                "summariesData": {
+                                    "type": "object",
+                                    "additionalProperties": {
+                                        "type": "object",
+                                        "additionalProperties": {
+                                            "anyOf": [
+                                                {
+                                                    "type": "integer"
+                                                },
+                                                {
+                                                    "type": "number"
+                                                }
+                                            ]
+                                        }
+                                    }
+                                }
+                            },
+                            "required": [
+                                "brand_name",
+                                "brand_names",
+                                "domains"
+                            ]
+                        }
+                    },
+                    "existsDates": {
+                        "type": "array",
+                        "items": {
+                            "type": "string"
+                        }
+                    }
+                },
+                "required": [
+                    "dates",
+                    "count_keywords",
+                    "competitors"
+                ]
             }
         }
     }

@@ -206,12 +206,32 @@
                         "const": "Sort by tone",
                         "readOnly": true
                     },
-                    "Sentiment_positive": {
-                        "const": "Positive sentiment",
+                    "sentiment": {
+                        "const": "sentiment",
                         "readOnly": true
                     },
-                    "Sentiment_negative": {
-                        "const": "Negative sentiment",
+                    "Positive": {
+                        "const": "Positive",
+                        "readOnly": true
+                    },
+                    "Negative": {
+                        "const": "Negative",
+                        "readOnly": true
+                    },
+                    "Neutral": {
+                        "const": "Neutral",
+                        "readOnly": true
+                    },
+                    "Visibility_in_sources": {
+                        "const": "Visibility in sources",
+                        "readOnly": true
+                    },
+                    "Brand": {
+                        "const": "Brand",
+                        "readOnly": true
+                    },
+                    "Sov": {
+                        "const": "SoV",
                         "readOnly": true
                     },
                     "Prompts_can_be_deleted_and_restored_within_the_same_group": {
@@ -392,8 +412,13 @@
                     "Remove_prompt",
                     "Sort_mentioned",
                     "Sort_sentiment",
-                    "Sentiment_positive",
-                    "Sentiment_negative",
+                    "sentiment",
+                    "Positive",
+                    "Negative",
+                    "Neutral",
+                    "Visibility_in_sources",
+                    "Brand",
+                    "Sov",
                     "Prompts_can_be_deleted_and_restored_within_the_same_group",
                     "Autogeneration_of_prompts",
                     "Type_of_activity",

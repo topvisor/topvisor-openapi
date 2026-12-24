@@ -1,0 +1,46 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "Topvisor/AiTracker_2.Types.Competitors.AggregateField",
+        "version": "2.0.0"
+    },
+    "paths": {},
+    "components": {
+        "schemas": {
+            "AiTracker_2.Types.Competitors.AggregateField": {
+                "type": "string",
+                "enum": [
+                    "count_keywords",
+                    "visibility",
+                    "sov",
+                    "count_mentioned",
+                    "annotations_count_mentioned",
+                    "sentiment_negative",
+                    "sentiment_positive",
+                    "sentiment_neutral"
+                ],
+                "x-enum-varnames": [
+                    "CountKeywords",
+                    "Visibility",
+                    "Sov",
+                    "CountMentioned",
+                    "AnnotationsCountMentioned",
+                    "SentimentNegative",
+                    "SentimentPositive",
+                    "SentimentNeutral"
+                ],
+                "x-enum-descriptions": [
+                    "Количество промптов, в ответах ИИ на которые найден бренд.",
+                    "Видимость бренда в ответах ИИ, %.",
+                    "Доля упоминаний бренда в ответах ИИ среди упоминаний всех брендов, %.",
+                    "Количество упоминаний бренда в ответах ИИ.",
+                    "Видимость бренда в источниках, %.",
+                    "Количество упоминаний бренда в ответах ИИ с негативной тональностью.",
+                    "Количество упоминаний бренда в ответах ИИ с позитивной тональностью.",
+                    "Количество упоминаний бренда в ответах ИИ с нейтральной тональностью."
+                ],
+                "title": "Поле агрегации статистики по конкурентам."
+            }
+        }
+    }
+}

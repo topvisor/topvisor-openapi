@@ -208,10 +208,7 @@ export interface paths {
         patch?: never;
         trace?: never;
     };  
-    /**
-     * Получение плоского списка брендов из ответов ИИ-Трекера.
-     * @description TODO: Это пример. Нужно группировать бренды и выводить сводку.
-     */
+    /** Получение сводки по конкурентам из ответов ИИ-Трекера. */
     "/get/aiTracker_2/competitors/": {
         parameters: {
             query?: never;

@@ -7,12 +7,13 @@ export type paths = Record<string, never>;
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        /**
-         * Получение плоского списка брендов из ответов ИИ-Трекера.
-         * @description TODO: Это пример. Нужно группировать бренды и выводить сводку.
-         */
+        /** Получение сводки по конкурентам из ответов ИИ-Трекера. */
         "AiTracker_2.Methods.Competitors.Get": {
+            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только бренды и их домены. */
+            aggregate_fields?: import('../../Types/Competitors/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Competitors.AggregateFields'] | null;
             model_key: unknown;
+            /** Добавить в результат даты, в которых были проверки (existsDates). */
+            show_exists_dates?: boolean;
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */
@@ -97,7 +98,21 @@ export interface components {
              */
             offset?: number;
         };
-        "AiTracker_2.Methods.Competitors.Get.Exec": import('../../../Models/KeywordsAi/Keywords.ts').components['schemas']['Models.KeywordsAi.Keywords'][];
+        "AiTracker_2.Methods.Competitors.Get.Exec": {
+            dates: string[];
+            count_keywords: number;
+            competitors: {
+                brand_name: string;
+                brand_names: string[];
+                domains: string[];
+                summariesData?: {
+                    [key: string]: {
+                        [key: string]: number;
+                    };
+                };
+            }[];
+            existsDates?: string[];
+        };
     };
     responses: never;
     parameters: never;

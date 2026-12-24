@@ -476,8 +476,7 @@ paths:
       operationId: GetAiTracker2Competitors
       tags:
         - AiTracker_2
-      summary: Получение плоского списка брендов из ответов ИИ-Трекера.
-      description: 'TODO: Это пример. Нужно группировать бренды и выводить сводку.'
+      summary: Получение сводки по конкурентам из ответов ИИ-Трекера.
       requestBody:
         content:
           application/json:
@@ -7247,10 +7246,53 @@ components:
             need set qualifiers:
               - date
               - model_key
+    AiTracker_2.Types.Competitors.AggregateField:
+      type: string
+      enum:
+        - count_keywords
+        - visibility
+        - sov
+        - count_mentioned
+        - annotations_count_mentioned
+        - sentiment_negative
+        - sentiment_positive
+        - sentiment_neutral
+      x-enum-varnames:
+        - CountKeywords
+        - Visibility
+        - Sov
+        - CountMentioned
+        - AnnotationsCountMentioned
+        - SentimentNegative
+        - SentimentPositive
+        - SentimentNeutral
+      x-enum-descriptions:
+        - Количество промптов, в ответах ИИ на которые найден бренд.
+        - Видимость бренда в ответах ИИ, %.
+        - Доля упоминаний бренда в ответах ИИ среди упоминаний всех брендов, %.
+        - Количество упоминаний бренда в ответах ИИ.
+        - Видимость бренда в источниках, %.
+        - Количество упоминаний бренда в ответах ИИ с негативной тональностью.
+        - Количество упоминаний бренда в ответах ИИ с позитивной тональностью.
+        - Количество упоминаний бренда в ответах ИИ с нейтральной тональностью.
+      title: Поле агрегации статистики по конкурентам.
+    AiTracker_2.Types.Competitors.AggregateFields:
+      type: array
+      items:
+        $ref: '#/components/schemas/AiTracker_2.Types.Competitors.AggregateField'
+      title: Поля агрегации статистики по конкурентам.
     AiTracker_2.Methods.Competitors.Get:
       type: object
       properties:
+        aggregate_fields:
+          title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только бренды и их домены.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/AiTracker_2.Types.Competitors.AggregateFields'
         model_key: {}
+        show_exists_dates:
+          title: Добавить в результат даты, в которых были проверки (existsDates).
+          type: boolean
         group_folder_id_depth:
           title: При фильтрации по ID папок также искать в подпапках.
           type: boolean
@@ -7347,12 +7389,51 @@ components:
       required:
         - model_key
         - project_id
-      title: Получение плоского списка брендов из ответов ИИ-Трекера.
-      description: 'TODO: Это пример. Нужно группировать бренды и выводить сводку.'
+      title: Получение сводки по конкурентам из ответов ИИ-Трекера.
     AiTracker_2.Methods.Competitors.Get.Exec:
-      type: array
-      items:
-        $ref: '#/components/schemas/Models.KeywordsAi.Keywords'
+      type: object
+      properties:
+        dates:
+          type: array
+          items:
+            type: string
+        count_keywords:
+          type: integer
+        competitors:
+          type: array
+          items:
+            type: object
+            properties:
+              brand_name:
+                type: string
+              brand_names:
+                type: array
+                items:
+                  type: string
+              domains:
+                type: array
+                items:
+                  type: string
+              summariesData:
+                type: object
+                additionalProperties:
+                  type: object
+                  additionalProperties:
+                    anyOf:
+                      - type: integer
+                      - type: number
+            required:
+              - brand_name
+              - brand_names
+              - domains
+        existsDates:
+          type: array
+          items:
+            type: string
+      required:
+        - dates
+        - count_keywords
+        - competitors
     AiTracker_2.Methods.History.Del:
       type: object
       properties:
