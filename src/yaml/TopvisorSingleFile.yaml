@@ -6988,10 +6988,6 @@ components:
     AiTracker_2.Methods.Annotations.Get:
       type: object
       properties:
-        model_key: {}
-        show_exists_dates:
-          title: Добавить в результат даты, в которых были проверки (existsDates).
-          type: boolean
         aggregate_fields:
           title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.
           nullable: true
@@ -7005,6 +7001,10 @@ components:
           title: Фильтр по URL источника.
           nullable: true
           type: string
+        model_key: {}
+        show_exists_dates:
+          title: Добавить в результат даты, в которых были проверки (existsDates).
+          type: boolean
         group_folder_id_depth:
           title: При фильтрации по ID папок также искать в подпапках.
           type: boolean

@@ -11,7 +11,7 @@ export interface components {
          * Формат экспорта.
          * @enum {string}
          */
-        "AiTracker_2.Types.Annotations.Export.Output": "csv";
+        "AiTracker_2.Types.Export.Output": "csv";
     };
     responses: never;
     parameters: never;
