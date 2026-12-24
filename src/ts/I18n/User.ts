@@ -163,6 +163,8 @@ export interface components {
             /** @constant */
             readonly Email_exists3: "This email already exists. <br>In order to link it to this account enter your password from ";
             /** @constant */
+            readonly Account_blocked_contact_support: "Your account is blocked. Contact Customer Support to restore access.";
+            /** @constant */
             readonly Join_email: "Join email";
             /** @constant */
             readonly Enter_password_for_email: "Enter password for this email";

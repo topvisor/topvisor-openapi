@@ -318,6 +318,10 @@
                         "const": "This email already exists. <br>In order to link it to this account enter your password from ",
                         "readOnly": true
                     },
+                    "Account_blocked_contact_support": {
+                        "const": "Your account is blocked. Contact Customer Support to restore access.",
+                        "readOnly": true
+                    },
                     "Join_email": {
                         "const": "Join email",
                         "readOnly": true
@@ -1093,6 +1097,7 @@
                     "Email_exists",
                     "Email_exists2",
                     "Email_exists3",
+                    "Account_blocked_contact_support",
                     "Join_email",
                     "Enter_password_for_email",
                     "Email_changed_from_to",
