@@ -171,9 +171,9 @@ export interface components {
             /** @constant */
             readonly Delete_group_warning: "<b>Important!</b><br>If you delete a group, all prompts in the group will be deleted immediately.";
             /** @constant */
-            readonly Visibility_description: "Visibility is a percentage of prompts your brand is being mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on AI Visibility →</a>";
+            readonly Visibility_description: "Visibility is a percentage of prompts a brand is being mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on AI Visibility →</a>";
             /** @constant */
-            readonly Mentions_description: "Mentions are how much your brand is mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on mentions →</a>";
+            readonly Mentions_description: "Mentions are how much a brand is mentioned in AI. Dynamics shows how much the metrics changed compared with the first check in the period selected in Calendar.<br><br><a href=\"https://{{ $site.host }}/support/ai-tracker/summary/\" target=\"_blank\">More on mentions →</a>";
         };
     };
     responses: never;
