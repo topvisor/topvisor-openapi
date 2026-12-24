@@ -11,7 +11,7 @@ export interface components {
          * Поле агрегации статистики по источникам.
          * @enum {string}
          */
-        "AiTracker_2.Types.Annotations.AggregateField": "countUrls" | "countKeywords" | "visibility";
+        "AiTracker_2.Types.Annotations.AggregateField": "count_urls" | "count_keywords" | "visibility";
     };
     responses: never;
     parameters: never;

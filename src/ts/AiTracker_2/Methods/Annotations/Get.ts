@@ -107,14 +107,14 @@ export interface components {
                 domain: string;
                 summariesData?: {
                     [key: string]: {
-                        countUrls?: number;
-                        countKeywords?: number;
+                        count_urls?: number;
+                        count_keywords?: number;
                         visibility?: number;
                     };
                 };
             }[];
             dates: string[];
-            countKeywords: number;
+            count_keywords: number;
             existsDates?: string[];
         };
     };

@@ -6911,8 +6911,8 @@ components:
     AiTracker_2.Types.Annotations.AggregateField:
       type: string
       enum:
-        - countUrls
-        - countKeywords
+        - count_urls
+        - count_keywords
         - visibility
       x-enum-varnames:
         - CountUrls
@@ -7117,9 +7117,9 @@ components:
                 additionalProperties:
                   type: object
                   properties:
-                    countUrls:
+                    count_urls:
                       type: integer
-                    countKeywords:
+                    count_keywords:
                       type: integer
                     visibility:
                       type: number
@@ -7129,7 +7129,7 @@ components:
           type: array
           items:
             type: string
-        countKeywords:
+        count_keywords:
           type: integer
         existsDates:
           type: array
@@ -7138,7 +7138,7 @@ components:
       required:
         - annotations
         - dates
-        - countKeywords
+        - count_keywords
     Models.KeywordsAi.Keywords:
       properties:
         COUNT(*):

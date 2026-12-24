@@ -10,8 +10,8 @@
             "AiTracker_2.Types.Annotations.AggregateField": {
                 "type": "string",
                 "enum": [
-                    "countUrls",
-                    "countKeywords",
+                    "count_urls",
+                    "count_keywords",
                     "visibility"
                 ],
                 "x-enum-varnames": [
