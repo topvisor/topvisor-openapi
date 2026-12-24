@@ -101,7 +101,25 @@ export interface components {
              *       ]
              *     }
              */
+            metadata_site?: unknown[] | null;
+            /**
+             * @example {
+             *       "need set qualifiers": [
+             *         "date",
+             *         "model_key"
+             *       ]
+             *     }
+             */
             annotations?: any;
+            /**
+             * @example {
+             *       "need set qualifiers": [
+             *         "date",
+             *         "model_key"
+             *       ]
+             *     }
+             */
+            annotation_url?: unknown[] | null;
             /**
              * @example {
              *       "need set qualifiers": [

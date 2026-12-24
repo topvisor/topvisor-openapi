@@ -7221,7 +7221,21 @@ components:
             need set qualifiers:
               - date
               - model_key
+        metadata_site:
+          type: array
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
         annotations:
+          nullable: true
+          example:
+            need set qualifiers:
+              - date
+              - model_key
+        annotation_url:
+          type: array
           nullable: true
           example:
             need set qualifiers:
