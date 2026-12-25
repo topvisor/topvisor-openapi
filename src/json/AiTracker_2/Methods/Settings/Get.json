@@ -71,13 +71,17 @@
                                     "items": {
                                         "type": "string"
                                     }
+                                },
+                                "annotations_available": {
+                                    "type": "boolean"
                                 }
                             },
                             "required": [
                                 "name",
                                 "key",
                                 "enabled",
-                                "available_settings_names"
+                                "available_settings_names",
+                                "annotations_available"
                             ]
                         }
                     }

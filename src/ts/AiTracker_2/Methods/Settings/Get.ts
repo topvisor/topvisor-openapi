@@ -28,6 +28,7 @@ export interface components {
                 key: unknown;
                 enabled: number;
                 available_settings_names: string[];
+                annotations_available: boolean;
             }[];
         } | null;
     };

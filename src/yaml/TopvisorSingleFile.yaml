@@ -7971,11 +7971,14 @@ components:
                 type: array
                 items:
                   type: string
+              annotations_available:
+                type: boolean
             required:
               - name
               - key
               - enabled
               - available_settings_names
+              - annotations_available
       required:
         - project_id
         - models_keys
