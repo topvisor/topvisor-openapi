@@ -7102,6 +7102,7 @@ components:
         - project_id
       title: Получение статистики по источникам ответов ИИ-Трекера.
     AiTracker_2.Methods.Annotations.Get.Exec:
+      title: '`count_keywords` — количество уникальных промптов с источниками.'
       type: object
       properties:
         annotations:

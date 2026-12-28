@@ -102,6 +102,7 @@ export interface components {
              */
             offset?: number;
         };
+        /** `count_keywords` — количество уникальных промптов с источниками. */
         "AiTracker_2.Methods.Annotations.Get.Exec": {
             annotations: {
                 domain: string;
