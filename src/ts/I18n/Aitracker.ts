@@ -77,6 +77,12 @@ export interface components {
             /** @constant */
             readonly No_data_by_filter: "No data found with current filter.<br>Try a different filter selection.<br>🛠️ <a href=\"/support/ai-tracker/\" target=\"_blank\">How AI Tracker works →</a> and 🎯 <a href=\"/ai-tracker/\" target=\"_blank\">Why you need to check mentions in AI</a>";
             /** @constant */
+            readonly No_web_search_in_project: "No checks with web search have been run in this project.";
+            /** @constant */
+            readonly No_web_search_for_model: "No checks with web search have been run for the selected AI model.";
+            /** @constant */
+            readonly Enable_web_search_for_annotations?: "To generate the report, enable web search for the AI models you need and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>";
+            /** @constant */
             readonly Add_neural_networks: "Pick AIs to launch analysis.<br>✨ <a href=\"/support/ai-tracker/\" target=\"_blank\">How to add AIs →</a>";
             /** @constant */
             readonly Add_prompts_to_go: "Add prompts to launch analysis.<br>🔑 <a href=\"/support/ai-tracker/\" target=\"_blank\">How to add prompts →</a>";
@@ -90,6 +96,17 @@ export interface components {
             readonly Header_start_short: "Scan";
             /** @constant */
             readonly Prompts: "Prompts";
+            /** @constant */
+            readonly Top_annotations: "Top annotations";
+            /** @constant */
+            readonly Annotation_urls: "Annotation URLs";
+            /** @constant */
+            readonly Annotation_hints: {
+                domain: "Domains cited by the AI model in its responses to prompts.";
+                count_urls: "Number of unique pages on the domain cited by the AI model.";
+                count_keywords: "Number of prompts whose responses cite the domain.";
+                visibility: "Percentage of checked prompts whose responses cite the domain.";
+            };
             /** @constant */
             readonly Prompt: "Prompt";
             /** @constant */
