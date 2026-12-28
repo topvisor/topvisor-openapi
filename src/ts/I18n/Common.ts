@@ -763,6 +763,8 @@ export interface components {
             /** @constant */
             readonly Menu_aiTracker: "AI Tracker";
             /** @constant */
+            readonly Menu_aiAnnotations: "AI Citations";
+            /** @constant */
             readonly Menu_snapshots: "SERP Snapshots";
             /** @constant */
             readonly Menu_competitors: "My competitors";

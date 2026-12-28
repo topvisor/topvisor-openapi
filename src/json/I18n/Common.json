@@ -1508,6 +1508,10 @@
                         "const": "AI Tracker",
                         "readOnly": true
                     },
+                    "Menu_aiAnnotations": {
+                        "const": "AI Citations",
+                        "readOnly": true
+                    },
                     "Menu_snapshots": {
                         "const": "SERP Snapshots",
                         "readOnly": true
@@ -2436,6 +2440,7 @@
                     "Menu_dynamics_search",
                     "Menu_dynamics",
                     "Menu_aiTracker",
+                    "Menu_aiAnnotations",
                     "Menu_snapshots",
                     "Menu_competitors",
                     "Menu_phrases",
