@@ -12275,6 +12275,18 @@ components:
       title: Получение списка задач.
     Projects_2.Methods.Tasks.Get.Exec:
       nullable: true
+    Snapshots_2.Types.Competitors.OutputFormat:
+      type: string
+      enum:
+        - domain
+        - url
+      x-enum-varnames:
+        - Domain
+        - Url
+      x-enum-descriptions:
+        - По домену.
+        - По url.
+      title: Формат вывода конкурентов.
     Snapshots_2.Methods.Competitors.Get:
       type: object
       properties:
@@ -12293,13 +12305,15 @@ components:
         show_visibility:
           title: Добавить в результат.
           type: boolean
-        show_urls:
-          title: Добавить в результат.
-          type: boolean
         domains:
           title: Фильтр по доменам.
           nullable: true
           type: array
+        competitor_by:
+          title: Критерий группировки конкурентов в отчёте.
+          default: domain
+          allOf:
+            - $ref: '#/components/schemas/Snapshots_2.Types.Competitors.OutputFormat'
         group_folder_id_depth:
           title: При фильтрации по ID папок также искать в подпапках.
           type: boolean

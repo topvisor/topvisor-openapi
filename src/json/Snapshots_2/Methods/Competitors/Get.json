@@ -30,14 +30,19 @@
                         "title": "Добавить в результат.",
                         "type": "boolean"
                     },
-                    "show_urls": {
-                        "title": "Добавить в результат.",
-                        "type": "boolean"
-                    },
                     "domains": {
                         "title": "Фильтр по доменам.",
                         "nullable": true,
                         "type": "array"
+                    },
+                    "competitor_by": {
+                        "title": "Критерий группировки конкурентов в отчёте.",
+                        "default": "domain",
+                        "allOf": [
+                            {
+                                "$ref": "../../../Snapshots_2/Types/Competitors/OutputFormat.json#/components/schemas/Snapshots_2.Types.Competitors.OutputFormat"
+                            }
+                        ]
                     },
                     "group_folder_id_depth": {
                         "title": "При фильтрации по ID папок также искать в подпапках.",

@@ -22,10 +22,13 @@ export interface components {
             show_median?: boolean;
             /** Добавить в результат. */
             show_visibility?: boolean;
-            /** Добавить в результат. */
-            show_urls?: boolean;
             /** Фильтр по доменам. */
             domains?: unknown[] | null;
+            /**
+             * Критерий группировки конкурентов в отчёте.
+             * @default domain
+             */
+            competitor_by?: import('../../Types/Competitors/OutputFormat.ts').components['schemas']['Snapshots_2.Types.Competitors.OutputFormat'];
             /** При фильтрации по ID папок также искать в подпапках. */
             group_folder_id_depth?: boolean;
             /** Показывать удаленные запросы. */
