@@ -154,8 +154,16 @@
                         "const": "No checks with web search have been run for the selected AI model.",
                         "readOnly": true
                     },
+                    "Run_check_for_annotations": {
+                        "const": "Run a check to collect sources.",
+                        "readOnly": true
+                    },
                     "Enable_web_search_for_annotations": {
-                        "const": "To generate the report, enable web search for the AI models you need and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>",
+                        "const": "To collect sources, enable web search for the AI models you need<br>and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>",
+                        "readOnly": true
+                    },
+                    "No_annotation_models": {
+                        "const": "You have no AI models enabled that support citations.<br>✨ <a href=\"/support/ai-tracker/\" target=\"_blank\">How to add AIs →</a>",
                         "readOnly": true
                     },
                     "Add_neural_networks": {
@@ -428,6 +436,8 @@
                     "No_data_by_filter",
                     "No_web_search_in_project",
                     "No_web_search_for_model",
+                    "Run_check_for_annotations",
+                    "No_annotation_models",
                     "Add_neural_networks",
                     "Add_prompts_to_go",
                     "Settings",

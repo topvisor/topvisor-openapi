@@ -81,7 +81,11 @@ export interface components {
             /** @constant */
             readonly No_web_search_for_model: "No checks with web search have been run for the selected AI model.";
             /** @constant */
-            readonly Enable_web_search_for_annotations?: "To generate the report, enable web search for the AI models you need and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>";
+            readonly Run_check_for_annotations: "Run a check to collect sources.";
+            /** @constant */
+            readonly Enable_web_search_for_annotations?: "To collect sources, enable web search for the AI models you need<br>and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>";
+            /** @constant */
+            readonly No_annotation_models: "You have no AI models enabled that support citations.<br>✨ <a href=\"/support/ai-tracker/\" target=\"_blank\">How to add AIs →</a>";
             /** @constant */
             readonly Add_neural_networks: "Pick AIs to launch analysis.<br>✨ <a href=\"/support/ai-tracker/\" target=\"_blank\">How to add AIs →</a>";
             /** @constant */
