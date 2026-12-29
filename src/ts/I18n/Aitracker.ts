@@ -81,6 +81,8 @@ export interface components {
             /** @constant */
             readonly No_web_search_for_model: "No checks with web search have been run for the selected AI model.";
             /** @constant */
+            readonly No_annotations_by_filter?: "No citations match the current filters.<br>Change or reset the filters.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>";
+            /** @constant */
             readonly Run_check_for_annotations: "Run a check to collect sources.";
             /** @constant */
             readonly Enable_web_search_for_annotations?: "To collect sources, enable web search for the AI models you need<br>and run a check.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>";

@@ -154,6 +154,10 @@
                         "const": "No checks with web search have been run for the selected AI model.",
                         "readOnly": true
                     },
+                    "No_annotations_by_filter": {
+                        "const": "No citations match the current filters.<br>Change or reset the filters.<br><a href=\"https://topvisor.com/support/ai-citations/\" target=\"_blank\" rel=\"noopener noreferrer\">How to use AI Citations →</a>",
+                        "readOnly": true
+                    },
                     "Run_check_for_annotations": {
                         "const": "Run a check to collect sources.",
                         "readOnly": true
