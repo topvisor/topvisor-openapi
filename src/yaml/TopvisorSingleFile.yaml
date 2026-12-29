@@ -7004,10 +7004,11 @@ components:
           nullable: true
           allOf:
             - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateFields'
-        domain:
-          title: Фильтр по домену источника.
+        domains:
+          title: Фильтр по доменам.
           nullable: true
-          type: string
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.StringArray'
         group_by:
           title: Критерий группировки источников в отчёте.
           default: domain
