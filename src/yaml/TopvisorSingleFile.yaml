@@ -6927,6 +6927,18 @@ components:
       items:
         $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateField'
       title: Поля агрегации статистики по источникам.
+    AiTracker_2.Types.Annotations.OutputFormat:
+      type: string
+      enum:
+        - domain
+        - url
+      x-enum-varnames:
+        - Domain
+        - Url
+      x-enum-descriptions:
+        - По домену.
+        - По URL.
+      title: Формат вывода источников.
     Reports_2.Types.OnlyExistsByDateType:
       type: integer
       enum:
@@ -6988,7 +7000,7 @@ components:
       type: object
       properties:
         aggregate_fields:
-          title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.
+          title: Поля агрегации, которые нужно вернуть. Если не переданы, возвращается список источников без показателей.
           nullable: true
           allOf:
             - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateFields'
@@ -6996,10 +7008,11 @@ components:
           title: Фильтр по домену источника.
           nullable: true
           type: string
-        url:
-          title: Фильтр по URL источника.
-          nullable: true
-          type: string
+        group_by:
+          title: Критерий группировки источников в отчёте.
+          default: domain
+          allOf:
+            - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.OutputFormat'
         model_key: {}
         show_exists_dates:
           title: Добавить в результат даты, в которых были проверки (existsDates).
@@ -7111,6 +7124,8 @@ components:
             type: object
             properties:
               domain:
+                type: string
+              url:
                 type: string
               summariesData:
                 type: object

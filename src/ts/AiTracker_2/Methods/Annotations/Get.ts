@@ -9,12 +9,15 @@ export interface components {
     schemas: {
         /** Получение статистики по источникам ответов ИИ-Трекера. */
         "AiTracker_2.Methods.Annotations.Get": {
-            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены. */
+            /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращается список источников без показателей. */
             aggregate_fields?: import('../../Types/Annotations/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Annotations.AggregateFields'] | null;
             /** Фильтр по домену источника. */
             domain?: string | null;
-            /** Фильтр по URL источника. */
-            url?: string | null;
+            /**
+             * Критерий группировки источников в отчёте.
+             * @default domain
+             */
+            group_by?: import('../../Types/Annotations/OutputFormat.ts').components['schemas']['AiTracker_2.Types.Annotations.OutputFormat'];
             model_key: unknown;
             /** Добавить в результат даты, в которых были проверки (existsDates). */
             show_exists_dates?: boolean;
@@ -106,6 +109,7 @@ export interface components {
         "AiTracker_2.Methods.Annotations.Get.Exec": {
             annotations: {
                 domain: string;
+                url?: string;
                 summariesData?: {
                     [key: string]: {
                         count_urls?: number;

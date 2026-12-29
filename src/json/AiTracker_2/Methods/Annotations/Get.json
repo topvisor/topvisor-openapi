@@ -11,7 +11,7 @@
                 "type": "object",
                 "properties": {
                     "aggregate_fields": {
-                        "title": "Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только домены.",
+                        "title": "Поля агрегации, которые нужно вернуть. Если не переданы, возвращается список источников без показателей.",
                         "nullable": true,
                         "allOf": [
                             {
@@ -24,10 +24,14 @@
                         "nullable": true,
                         "type": "string"
                     },
-                    "url": {
-                        "title": "Фильтр по URL источника.",
-                        "nullable": true,
-                        "type": "string"
+                    "group_by": {
+                        "title": "Критерий группировки источников в отчёте.",
+                        "default": "domain",
+                        "allOf": [
+                            {
+                                "$ref": "../../../AiTracker_2/Types/Annotations/OutputFormat.json#/components/schemas/AiTracker_2.Types.Annotations.OutputFormat"
+                            }
+                        ]
                     },
                     "model_key": {},
                     "show_exists_dates": {
@@ -162,6 +166,9 @@
                             "type": "object",
                             "properties": {
                                 "domain": {
+                                    "type": "string"
+                                },
+                                "url": {
                                     "type": "string"
                                 },
                                 "summariesData": {
