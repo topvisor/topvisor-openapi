@@ -34,6 +34,9 @@
                     "data": {
                         "nullable": true
                     },
+                    "customData": {
+                        "nullable": true
+                    },
                     "signed": {
                         "nullable": true
                     },

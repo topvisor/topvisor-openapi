@@ -327,6 +327,10 @@ export interface components {
             /** @constant */
             readonly Contract: "License agreement";
             /** @constant */
+            readonly Contract_number: "Contract number";
+            /** @constant */
+            readonly Custom_fields: "Individual settings";
+            /** @constant */
             readonly Natural_person: "Individual";
             /** @constant */
             readonly Legal_person: "Company";

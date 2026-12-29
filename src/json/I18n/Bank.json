@@ -646,6 +646,14 @@
                         "const": "License agreement",
                         "readOnly": true
                     },
+                    "Contract_number": {
+                        "const": "Contract number",
+                        "readOnly": true
+                    },
+                    "Custom_fields": {
+                        "const": "Individual settings",
+                        "readOnly": true
+                    },
                     "Natural_person": {
                         "const": "Individual",
                         "readOnly": true
@@ -1348,6 +1356,8 @@
                     "Offer",
                     "Contract_offer",
                     "Contract",
+                    "Contract_number",
+                    "Custom_fields",
                     "Natural_person",
                     "Legal_person",
                     "Sole_proprietor",

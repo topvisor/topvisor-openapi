@@ -17,6 +17,7 @@ export interface components {
             contract_balance?: any;
             contract_tariff_id?: any;
             data?: any;
+            customData?: any;
             signed?: any;
             deleted?: any;
             edc_connected?: any;
