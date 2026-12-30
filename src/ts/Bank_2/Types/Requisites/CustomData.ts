@@ -13,6 +13,8 @@ export interface components {
          */
         "Bank_2.Types.Requisites.CustomData": {
             dogovor?: string | null;
+            service_description_suffix?: string | null;
+            by_dogovor_ru?: string | null;
         };
     };
     responses: never;

@@ -13,6 +13,14 @@
                     "dogovor": {
                         "nullable": true,
                         "type": "string"
+                    },
+                    "service_description_suffix": {
+                        "nullable": true,
+                        "type": "string"
+                    },
+                    "by_dogovor_ru": {
+                        "nullable": true,
+                        "type": "string"
                     }
                 },
                 "required": [],
