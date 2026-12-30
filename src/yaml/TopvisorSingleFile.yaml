@@ -7306,6 +7306,11 @@ components:
           nullable: true
           allOf:
             - $ref: '#/components/schemas/AiTracker_2.Types.Competitors.AggregateFields'
+        domains:
+          title: Фильтр по доменам конкурентов.
+          nullable: true
+          allOf:
+            - $ref: '#/components/schemas/TV.API.Types.StringArray'
         model_key: {}
         show_exists_dates:
           title: Добавить в результат даты, в которых были проверки (existsDates).

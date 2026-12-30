@@ -11,6 +11,8 @@ export interface components {
         "AiTracker_2.Methods.Competitors.Get": {
             /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращаются только бренды и их домены. */
             aggregate_fields?: import('../../Types/Competitors/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Competitors.AggregateFields'] | null;
+            /** Фильтр по доменам конкурентов. */
+            domains?: import('../../../TV/API/Types/StringArray.ts').components['schemas']['TV.API.Types.StringArray'] | null;
             model_key: unknown;
             /** Добавить в результат даты, в которых были проверки (existsDates). */
             show_exists_dates?: boolean;

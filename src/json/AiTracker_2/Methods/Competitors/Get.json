@@ -19,6 +19,15 @@
                             }
                         ]
                     },
+                    "domains": {
+                        "title": "Фильтр по доменам конкурентов.",
+                        "nullable": true,
+                        "allOf": [
+                            {
+                                "$ref": "../../../TV/API/Types/StringArray.json#/components/schemas/TV.API.Types.StringArray"
+                            }
+                        ]
+                    },
                     "model_key": {},
                     "show_exists_dates": {
                         "title": "Добавить в результат даты, в которых были проверки (existsDates).",
