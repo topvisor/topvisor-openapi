@@ -21,7 +21,6 @@
                     },
                     "domains": {
                         "title": "Фильтр по доменам.",
-                        "description": "Для `$group_by = 'url'`, чтобы выводить url указанных доменов.",
                         "nullable": true,
                         "allOf": [
                             {

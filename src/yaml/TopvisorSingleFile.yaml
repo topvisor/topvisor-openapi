@@ -7006,7 +7006,6 @@ components:
             - $ref: '#/components/schemas/AiTracker_2.Types.Annotations.AggregateFields'
         domains:
           title: Фильтр по доменам.
-          description: Для `$group_by = 'url'`, чтобы выводить url указанных доменов.
           nullable: true
           allOf:
             - $ref: '#/components/schemas/TV.API.Types.StringArray'

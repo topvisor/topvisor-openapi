@@ -11,10 +11,7 @@ export interface components {
         "AiTracker_2.Methods.Annotations.Get": {
             /** Поля агрегации, которые нужно вернуть. Если не переданы, возвращается список источников без показателей. */
             aggregate_fields?: import('../../Types/Annotations/AggregateFields.ts').components['schemas']['AiTracker_2.Types.Annotations.AggregateFields'] | null;
-            /**
-             * Фильтр по доменам.
-             * @description Для `$group_by = 'url'`, чтобы выводить url указанных доменов.
-             */
+            /** Фильтр по доменам. */
             domains?: import('../../../TV/API/Types/StringArray.ts').components['schemas']['TV.API.Types.StringArray'] | null;
             /**
              * Критерий группировки источников в отчёте.
