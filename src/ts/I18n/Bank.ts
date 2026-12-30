@@ -317,7 +317,9 @@ export interface components {
             /** @constant */
             readonly TV: "TV-";
             /** @constant */
-            readonly Grant_right_to_use_Topvisor?: "Right to use Topvisor software under contract";
+            readonly diadoc_by_contract: "under contract";
+            /** @constant */
+            readonly Grant_right_to_use_Topvisor?: "Right to use Topvisor software";
             /** @constant */
             readonly Mentioned_services_completed_in_full_notice: "The services mentioned above have been completed in full and on time. The customer does not have any concerns regarding volume, quality, and delivery timing.";
             /** @constant */

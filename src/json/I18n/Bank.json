@@ -626,8 +626,12 @@
                         "const": "TV-",
                         "readOnly": true
                     },
+                    "diadoc_by_contract": {
+                        "const": "under contract",
+                        "readOnly": true
+                    },
                     "Grant_right_to_use_Topvisor": {
-                        "const": "Right to use Topvisor software under contract",
+                        "const": "Right to use Topvisor software",
                         "readOnly": true
                     },
                     "Mentioned_services_completed_in_full_notice": {
@@ -1344,6 +1348,7 @@
                     "Contragent_message",
                     "for_1_month_on_pricing_plan",
                     "TV",
+                    "diadoc_by_contract",
                     "Mentioned_services_completed_in_full_notice",
                     "Offer",
                     "Contract_offer",
