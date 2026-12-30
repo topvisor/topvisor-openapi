@@ -105,8 +105,6 @@ export interface components {
             /** @constant */
             readonly Top_annotations: "Top annotations";
             /** @constant */
-            readonly Annotation_urls: "Annotation URLs";
-            /** @constant */
             readonly Annotation_hints: {
                 domain: "Domains cited by the AI model in its responses to prompts.";
                 count_urls: "Number of unique pages on the domain cited by the AI model.";

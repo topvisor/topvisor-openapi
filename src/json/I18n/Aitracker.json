@@ -202,10 +202,6 @@
                         "const": "Top annotations",
                         "readOnly": true
                     },
-                    "Annotation_urls": {
-                        "const": "Annotation URLs",
-                        "readOnly": true
-                    },
                     "Annotation_hints": {
                         "const": {
                             "domain": "Domains cited by the AI model in its responses to prompts.",
@@ -450,7 +446,6 @@
                     "Header_start_short",
                     "Prompts",
                     "Top_annotations",
-                    "Annotation_urls",
                     "Annotation_hints",
                     "Prompt",
                     "for_prompt",
