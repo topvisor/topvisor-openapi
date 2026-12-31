@@ -111,9 +111,9 @@ export interface components {
             /** @constant */
             readonly Impossible_link_profile: "It is impossible to link a profile";
             /** @constant */
-            readonly Message_summing_results_year: "Подвожу итоги 🎅🥂 Это займет пару минут...";
+            readonly Message_summing_results_year: "Подвожу итоги 🎅🥂 Это займёт пару минут...";
             /** @constant */
-            readonly Message_statistics_results_year?: "Вот как прошел ваш год в @topvisor ⬆️";
+            readonly Message_statistics_results_year?: "Вот как прошёл ваш год в @topvisor ⬆️";
             /** @constant */
             readonly Message_rank_results_year?: "Вот какие титулы вы заработали в @topvisor в этом году ⬆️";
             /** @constant */

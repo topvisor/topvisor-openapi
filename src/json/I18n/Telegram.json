@@ -215,11 +215,11 @@
                         "readOnly": true
                     },
                     "Message_summing_results_year": {
-                        "const": "Подвожу итоги 🎅🥂 Это займет пару минут...",
+                        "const": "Подвожу итоги 🎅🥂 Это займёт пару минут...",
                         "readOnly": true
                     },
                     "Message_statistics_results_year": {
-                        "const": "Вот как прошел ваш год в @topvisor ⬆️",
+                        "const": "Вот как прошёл ваш год в @topvisor ⬆️",
                         "readOnly": true
                     },
                     "Message_rank_results_year": {
